@@ -1,10 +1,10 @@
 {
-  "health": 16.708333333333332,
-  "hunger": 10.125,
+  "health": 20.22285714285714,
+  "hunger": 0.6685714285714286,
   "happiness": 0.0,
-  "energy": 40.0,
+  "energy": 60.0,
   "level": 9,
-  "streak": 16,
+  "streak": 15,
   "total_commits": 843,
   "mood": "struggling",
   "rpg_stats": {},
@@ -17,15 +17,6 @@
     "\ud83d\udc1b Bug Slayer"
   ],
   "history": [
-    {
-      "timestamp": "2026-10-31T11:58:50.106273+00:00",
-      "daily_commits": 0,
-      "daily_prs": 0,
-      "health": 33.766666666666666,
-      "mood": "elite",
-      "streak": 1,
-      "tier": "elder"
-    },
     {
       "timestamp": "2026-11-01T12:58:56.174031+00:00",
       "daily_commits": 0,
@@ -286,11 +277,20 @@
       "mood": "struggling",
       "streak": 15,
       "tier": "elder"
+    },
+    {
+      "timestamp": "2026-11-30T18:50:48.890422+00:00",
+      "daily_commits": 0,
+      "daily_prs": 0,
+      "health": 16.708333333333332,
+      "mood": "struggling",
+      "streak": 16,
+      "tier": "elder"
     }
   ],
   "brutal_stats": {
     "tier": "elder",
-    "github_years": 10.740588637919233,
+    "github_years": 10.743326488706366,
     "social_score": 1.25,
     "social_penalties": [],
     "social_bonuses": [
@@ -299,9 +299,7 @@
     "avg_repo_quality": 0.8503597122302169,
     "commit_quality_score": 1.0,
     "commit_quality_penalties": [],
-    "commit_quality_bonuses": [
-      "clean_history"
-    ],
+    "commit_quality_bonuses": [],
     "multipliers": {
       "xp": 0.25,
       "decay": 0.8,
@@ -309,16 +307,16 @@
     },
     "total_stars": 693,
     "self_starred_count": 159,
-    "language_diversity_penalty": 1.0,
-    "xp_earned": 20.25,
+    "language_diversity_penalty": 0.9,
+    "xp_earned": 1.3371428571428572,
     "dominant_language": "Python",
     "issues_closed": 1,
-    "issue_close_ratio": 0.16666666666666666,
-    "issue_score": 0.75,
+    "issue_close_ratio": 0.14285714285714285,
+    "issue_score": 0.7428571428571429,
     "can_prestige": false,
     "prestige_missing": [
       "Need Level 10"
     ]
   },
-  "last_update": "2026-11-29T15:20:57.056985+00:00"
+  "last_update": "2026-11-30T18:50:48.890422+00:00"
 }
