@@ -13,16 +13,16 @@
 <rect width="630" height="473" rx="9" fill="#0b0b0b"/>
 <path d="M0 22 V9 Q0 0 9 0 H621 Q630 0 630 9 V22 Z" fill="#2b2b2b"/>
 <circle cx="16" cy="11" r="4.5" fill="#ff5f56"/><circle cx="32" cy="11" r="4.5" fill="#ffbd2e"/><circle cx="48" cy="11" r="4.5" fill="#27c93f"/>
-<text x="300" y="15" text-anchor="middle" font-size="10.5" fill="#9a9a9a">htop · codey@github · <tspan fill="#ff4d4d" font-weight="700">FAILED at sca</tspan></text>
-<text x="622" y="15" text-anchor="end" font-size="9" fill="#7d7d7d">2026-12-04 14:34 UTC</text>
+<text x="300" y="15" text-anchor="middle" font-size="10.5" fill="#9a9a9a">htop · codey@github · <tspan fill="#ff4d4d" font-weight="700">FAILED at sast</tspan></text>
+<text x="622" y="15" text-anchor="end" font-size="9" fill="#7d7d7d">2026-12-05 15:25 UTC</text>
 <text x="8" y="40" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Health</text>
 <text x="62" y="40" font-size="11.5" fill="#e8e8e8" text-anchor="start" font-weight="700">[</text>
 <text class="bars" x="68.92" y="40" font-size="11.5" fill="#e6d84a" textLength="83.04" lengthAdjust="spacing">||||||||||||</text>
-<text x="318.04" y="40" font-size="11.5" fill="#e8e8e8" text-anchor="end" font-weight="700">33.7%</text>
+<text x="318.04" y="40" font-size="11.5" fill="#e8e8e8" text-anchor="end" font-weight="700">33.3%</text>
 <text x="319.04" y="40" font-size="11.5" fill="#e8e8e8" text-anchor="start" font-weight="700">]</text>
 <text x="8" y="57" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Hunger</text>
 <text x="62" y="57" font-size="11.5" fill="#e8e8e8" text-anchor="start" font-weight="700">[</text>
-<text x="318.04" y="57" font-size="11.5" fill="#e8e8e8" text-anchor="end" font-weight="700">1.0%</text>
+<text x="318.04" y="57" font-size="11.5" fill="#e8e8e8" text-anchor="end" font-weight="700">0.0%</text>
 <text x="319.04" y="57" font-size="11.5" fill="#e8e8e8" text-anchor="start" font-weight="700">]</text>
 <text x="8" y="74" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Happy</text>
 <text x="62" y="74" font-size="11.5" fill="#e8e8e8" text-anchor="start" font-weight="700">[</text>
@@ -40,19 +40,18 @@
 <text x="319.04" y="108" font-size="11.5" fill="#e8e8e8" text-anchor="start" font-weight="700">]</text>
 <text x="8" y="125" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Quality</text>
 <text x="62" y="125" font-size="11.5" fill="#e8e8e8" text-anchor="start" font-weight="700">[</text>
-<text class="bars" x="68.92" y="125" font-size="11.5" fill="#3ddc55" textLength="179.92" lengthAdjust="spacing">||||||||||||||||||||||||||</text>
-<text x="318.04" y="125" font-size="11.5" fill="#e8e8e8" text-anchor="end" font-weight="700">0.85/1.00</text>
+<text x="318.04" y="125" font-size="11.5" fill="#e8e8e8" text-anchor="end" font-weight="700">0.00/1.00</text>
 <text x="319.04" y="125" font-size="11.5" fill="#e8e8e8" text-anchor="start" font-weight="700">]</text>
 <text x="332" y="40" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Commits:</text>
-<text x="394.28" y="40" font-size="11.5" fill="#e8e8e8" font-weight="700">843 <tspan fill="#00cdcd">Streak:</tspan> 12d</text>
+<text x="394.28" y="40" font-size="11.5" fill="#e8e8e8" font-weight="700">843 <tspan fill="#00cdcd">Streak:</tspan> 11d</text>
 <text x="332" y="57" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Stars:</text>
-<text x="380.44" y="57" font-size="11.5" fill="#e8e8e8" font-weight="700">694 real <tspan fill="#7a7a7a">/</tspan> <tspan fill="#ff4d4d">159 self</tspan></text>
+<text x="380.44" y="57" font-size="11.5" fill="#e8e8e8" font-weight="700">0 real <tspan fill="#7a7a7a">/</tspan> <tspan fill="#e8e8e8">0 self</tspan></text>
 <text x="332" y="74" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Level:</text>
-<text x="380.44" y="74" font-size="11.5" fill="#e8e8e8" font-weight="700">9 <tspan fill="#00cdcd">Prestige:</tspan> -</text>
+<text x="380.44" y="74" font-size="11.5" fill="#e8e8e8" font-weight="700">10 <tspan fill="#00cdcd">Prestige:</tspan> -</text>
 <text x="332" y="91" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Uptime:</text>
-<text x="387.36" y="91" font-size="11.5" fill="#e8e8e8" font-weight="700">10.8 years</text>
+<text x="387.36" y="91" font-size="11.5" fill="#e8e8e8" font-weight="700">1.0 years</text>
 <text x="332" y="108" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Clearance:</text>
-<text x="408.12" y="108" font-size="11.5" fill="#e8e8e8" font-weight="700"><tspan fill="#00cdcd">L4 ARCHITECT</tspan></text>
+<text x="408.12" y="108" font-size="11.5" fill="#e8e8e8" font-weight="700"><tspan fill="#00cdcd">L1 TRAINEE</tspan></text>
 <text x="332" y="125" font-size="11.5" fill="#00cdcd" text-anchor="start" font-weight="700">Season:</text>
 <text x="387.36" y="125" font-size="11.5" fill="#e8e8e8" font-weight="700"><tspan fill="#e6d84a">Advent x1.3</tspan></text>
 <rect x="0" y="140" width="630" height="17" fill="#1fa84a"/>
@@ -70,19 +69,19 @@
 <text x="410" y="152.5" font-size="11.5" fill="#001a1a" text-anchor="start" font-weight="700">Command</text>
 <rect x="0" y="159" width="630" height="17" fill="#00cdcd"/>
 <text x="40" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">1337</text>
-<text x="48" y="171" font-size="11.5" fill="#001a1a" text-anchor="start">elder</text>
-<text x="134" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">9</text>
+<text x="48" y="171" font-size="11.5" fill="#001a1a" text-anchor="start">noob</text>
+<text x="134" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">10</text>
 <text x="160" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">0</text>
-<text x="204" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">694</text>
+<text x="204" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">0</text>
 <text x="258" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">843</text>
 <text x="266" y="171" font-size="11.5" fill="#001a1a" text-anchor="start" font-weight="700">R</text>
 <text x="318" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">100.0</text>
-<text x="360" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">33.7</text>
-<text x="400" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">10.8y</text>
-<text x="410" y="171" font-size="11.5" fill="#001a1a">codey [Python] mood=elite</text>
-<text class="cursor" x="589.9" y="171" font-size="11.5" fill="#001a1a">█</text>
+<text x="360" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">33.3</text>
+<text x="400" y="171" font-size="11.5" fill="#001a1a" text-anchor="end">1.0y</text>
+<text x="410" y="171" font-size="11.5" fill="#001a1a">codey [unknown] mood=elite</text>
+<text class="cursor" x="596.8" y="171" font-size="11.5" fill="#001a1a">█</text>
 <text x="40" y="188" font-size="11.5" fill="#e8e8e8" text-anchor="end">1338</text>
-<text x="48" y="188" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="48" y="188" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="188" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="188" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="188" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
@@ -91,9 +90,9 @@
 <text x="318" y="188" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="360" y="188" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="188" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="410" y="188" font-size="11.5" fill="#e8e8e8"><tspan fill="#7a7a7a">├─</tspan> build <tspan fill="#7a7a7a">streak=12d</tspan> <tspan font-weight="700">PASS</tspan></text>
+<text x="410" y="188" font-size="11.5" fill="#e8e8e8"><tspan fill="#7a7a7a">├─</tspan> build <tspan fill="#7a7a7a">streak=11d</tspan> <tspan font-weight="700">PASS</tspan></text>
 <text x="40" y="205" font-size="11.5" fill="#e8e8e8" text-anchor="end">1339</text>
-<text x="48" y="205" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="48" y="205" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="205" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="205" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="205" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
@@ -103,20 +102,22 @@
 <text x="360" y="205" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="205" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="410" y="205" font-size="11.5" fill="#e8e8e8"><tspan fill="#7a7a7a">├─</tspan> secrets-scan <tspan fill="#7a7a7a">clean</tspan> <tspan font-weight="700">PASS</tspan></text>
-<text x="40" y="222" font-size="11.5" fill="#e8e8e8" text-anchor="end">1340</text>
-<text x="48" y="222" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<g class="failrow">
+<text x="40" y="222" font-size="11.5" fill="#ff4d4d" text-anchor="end">1340</text>
+<text x="48" y="222" font-size="11.5" fill="#ff4d4d" text-anchor="start">noob</text>
 <text x="134" y="222" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="222" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="222" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="258" y="222" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="266" y="222" font-size="11.5" fill="#3ddc55" text-anchor="start" font-weight="700">S</text>
+<text x="266" y="222" font-size="11.5" fill="#ff4d4d" text-anchor="start" font-weight="700">Z</text>
 <text x="318" y="222" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="360" y="222" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="222" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="410" y="222" font-size="11.5" fill="#e8e8e8"><tspan fill="#7a7a7a">├─</tspan> sast <tspan fill="#7a7a7a">q=0.85</tspan> <tspan font-weight="700">PASS</tspan></text>
+<text x="410" y="222" font-size="11.5" fill="#ff4d4d"><tspan fill="#7a7a7a">├─</tspan> sast <tspan fill="#7a7a7a">q=0.00</tspan> <tspan font-weight="700">FAIL</tspan></text>
+</g>
 <g class="failrow">
 <text x="40" y="239" font-size="11.5" fill="#ff4d4d" text-anchor="end">1341</text>
-<text x="48" y="239" font-size="11.5" fill="#ff4d4d" text-anchor="start">elder</text>
+<text x="48" y="239" font-size="11.5" fill="#ff4d4d" text-anchor="start">noob</text>
 <text x="134" y="239" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="239" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="239" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
@@ -125,10 +126,10 @@
 <text x="318" y="239" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="360" y="239" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="239" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="410" y="239" font-size="11.5" fill="#ff4d4d"><tspan fill="#7a7a7a">├─</tspan> sca <tspan fill="#7a7a7a">health=34%</tspan> <tspan font-weight="700">FAIL</tspan></text>
+<text x="410" y="239" font-size="11.5" fill="#ff4d4d"><tspan fill="#7a7a7a">├─</tspan> sca <tspan fill="#7a7a7a">health=33%</tspan> <tspan font-weight="700">FAIL</tspan></text>
 </g>
 <text x="40" y="256" font-size="11.5" fill="#e8e8e8" text-anchor="end">1342</text>
-<text x="48" y="256" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="48" y="256" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="256" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="256" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="256" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
@@ -139,7 +140,7 @@
 <text x="400" y="256" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="410" y="256" font-size="11.5" fill="#e8e8e8"><tspan fill="#7a7a7a">├─</tspan> dast <tspan fill="#7a7a7a">energy=100%</tspan> <tspan font-weight="700">PASS</tspan></text>
 <text x="40" y="273" font-size="11.5" fill="#7a7a7a" text-anchor="end">1343</text>
-<text x="48" y="273" font-size="11.5" fill="#7a7a7a" text-anchor="start">elder</text>
+<text x="48" y="273" font-size="11.5" fill="#7a7a7a" text-anchor="start">noob</text>
 <text x="134" y="273" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="273" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="273" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
@@ -149,63 +150,63 @@
 <text x="360" y="273" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="273" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="410" y="273" font-size="11.5" fill="#7a7a7a"><tspan fill="#7a7a7a">└─</tspan> deploy <tspan fill="#7a7a7a">needs-fix</tspan> <tspan font-weight="700">BLOCKED</tspan></text>
-<text x="40" y="290" font-size="11.5" fill="#e8e8e8" text-anchor="end">1400</text>
-<text x="48" y="290" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="40" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="end">1400</text>
+<text x="48" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="start">noob</text>
 <text x="134" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="258" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="266" y="290" font-size="11.5" fill="#3ddc55" text-anchor="start" font-weight="700">S</text>
+<text x="266" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="start" font-weight="700">S</text>
 <text x="318" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="360" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="290" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="410" y="290" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">issues</tspan> closed=1 ratio=0.33</text>
-<text x="40" y="307" font-size="11.5" fill="#e8e8e8" text-anchor="end">1401</text>
-<text x="48" y="307" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="410" y="290" font-size="11.5" fill="#7a7a7a"><tspan font-weight="700">issues</tspan> idle</text>
+<text x="40" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="end">1402</text>
+<text x="48" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="start">noob</text>
 <text x="134" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="258" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="266" y="307" font-size="11.5" fill="#3ddc55" text-anchor="start" font-weight="700">S</text>
-<text x="318" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
+<text x="266" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="start" font-weight="700">S</text>
+<text x="318" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="end">0.0</text>
 <text x="360" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="307" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="410" y="307" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">issue-score</tspan> 1.10</text>
-<text x="40" y="324" font-size="11.5" fill="#e8e8e8" text-anchor="end">1402</text>
-<text x="48" y="324" font-size="11.5" fill="#ff4d4d" text-anchor="start">root</text>
+<text x="410" y="307" font-size="11.5" fill="#7a7a7a"><tspan font-weight="700">star-inflation</tspan> self=0</text>
+<text x="40" y="324" font-size="11.5" fill="#e8e8e8" text-anchor="end">1403</text>
+<text x="48" y="324" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="324" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="324" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="324" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="258" y="324" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="266" y="324" font-size="11.5" fill="#ff4d4d" text-anchor="start" font-weight="700">R</text>
-<text x="318" y="324" font-size="11.5" fill="#e8e8e8" text-anchor="end">18.6</text>
+<text x="266" y="324" font-size="11.5" fill="#3ddc55" text-anchor="start" font-weight="700">S</text>
+<text x="318" y="324" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="360" y="324" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="324" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="410" y="324" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">star-inflation</tspan> self=159</text>
-<text x="40" y="341" font-size="11.5" fill="#e8e8e8" text-anchor="end">1403</text>
-<text x="48" y="341" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="410" y="324" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">status-d</tspan> <tspan fill="#3ddc55">quality_curator</tspan></text>
+<text x="40" y="341" font-size="11.5" fill="#e8e8e8" text-anchor="end">1404</text>
+<text x="48" y="341" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="341" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="341" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="341" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="258" y="341" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="266" y="341" font-size="11.5" fill="#3ddc55" text-anchor="start" font-weight="700">S</text>
+<text x="266" y="341" font-size="11.5" fill="#e6d84a" text-anchor="start" font-weight="700">S</text>
 <text x="318" y="341" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="360" y="341" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="341" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="410" y="341" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">status-d</tspan> <tspan fill="#3ddc55">quality_curator</tspan></text>
-<text x="40" y="358" font-size="11.5" fill="#e8e8e8" text-anchor="end">1404</text>
-<text x="48" y="358" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="410" y="341" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">season-d</tspan> Advent x1.3</text>
+<text x="40" y="358" font-size="11.5" fill="#e8e8e8" text-anchor="end">1421</text>
+<text x="48" y="358" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="358" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="358" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="358" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="258" y="358" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="266" y="358" font-size="11.5" fill="#e6d84a" text-anchor="start" font-weight="700">S</text>
+<text x="266" y="358" font-size="11.5" fill="#7a7a7a" text-anchor="start" font-weight="700">S</text>
 <text x="318" y="358" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="360" y="358" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="400" y="358" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
-<text x="410" y="358" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">season-d</tspan> Advent x1.3</text>
+<text x="410" y="358" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">achv/decade_survivor</tspan></text>
 <text x="40" y="375" font-size="11.5" fill="#e8e8e8" text-anchor="end">1422</text>
-<text x="48" y="375" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="48" y="375" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="375" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="375" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="375" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
@@ -216,7 +217,7 @@
 <text x="400" y="375" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="410" y="375" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">achv/social_elite</tspan></text>
 <text x="40" y="392" font-size="11.5" fill="#e8e8e8" text-anchor="end">1423</text>
-<text x="48" y="392" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="48" y="392" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="392" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="392" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="392" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
@@ -227,7 +228,7 @@
 <text x="400" y="392" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="410" y="392" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">achv/quality_craftsman</tspan></text>
 <text x="40" y="409" font-size="11.5" fill="#e8e8e8" text-anchor="end">1424</text>
-<text x="48" y="409" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="48" y="409" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="409" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="409" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="409" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
@@ -238,7 +239,7 @@
 <text x="400" y="409" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="410" y="409" font-size="11.5" fill="#e8e8e8"><tspan font-weight="700">achv/quality_curator</tspan></text>
 <text x="40" y="426" font-size="11.5" fill="#e8e8e8" text-anchor="end">1425</text>
-<text x="48" y="426" font-size="11.5" fill="#e8e8e8" text-anchor="start">elder</text>
+<text x="48" y="426" font-size="11.5" fill="#e8e8e8" text-anchor="start">noob</text>
 <text x="134" y="426" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="160" y="426" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
 <text x="204" y="426" font-size="11.5" fill="#7a7a7a" text-anchor="end">-</text>
