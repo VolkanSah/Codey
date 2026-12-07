@@ -6,9 +6,9 @@
       <stop offset="100%" stop-color="#030410"/>
     </radialGradient>
     <linearGradient id="pbase" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0a2030"/>
-      <stop offset="50%" stop-color="#1f8a8a"/>
-      <stop offset="100%" stop-color="#0a2030"/>
+      <stop offset="0%" stop-color="#2a0e08"/>
+      <stop offset="50%" stop-color="#b8481f"/>
+      <stop offset="100%" stop-color="#2a0e08"/>
     </linearGradient>
     <radialGradient id="shade" cx="32%" cy="30%" r="80%">
       <stop offset="0%" stop-color="#000" stop-opacity="0"/>
@@ -16,17 +16,17 @@
       <stop offset="100%" stop-color="#000" stop-opacity="0.92"/>
     </radialGradient>
     <radialGradient id="halo" cx="50%" cy="50%" r="50%">
-      <stop offset="70%" stop-color="#4fe3c1" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#4fe3c1" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#ff9a4d" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ff9a4d" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="barg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1f8a8a"/>
-      <stop offset="100%" stop-color="#4fe3c1"/>
+      <stop offset="0%" stop-color="#b8481f"/>
+      <stop offset="100%" stop-color="#ff9a4d"/>
     </linearGradient>
     <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4fe3c1" stop-opacity="0.15"/>
-      <stop offset="50%" stop-color="#4fe3c1" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#4fe3c1" stop-opacity="0.15"/>
+      <stop offset="0%" stop-color="#ff9a4d" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#ff9a4d" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ff9a4d" stop-opacity="0.15"/>
     </linearGradient>
     <clipPath id="pc"><circle cx="141" cy="186" r="58"/></clipPath>
     <style>
@@ -62,18 +62,18 @@ text { font-family: 'JetBrains Mono','Fira Code','Courier New',monospace; }
   <g class="shoot"><line x1="470" y1="70" x2="500" y2="82" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity="0.9"/></g>
 
   <!-- frame -->
-  <rect x="15" y="15" width="600" height="443" rx="10" fill="#05061a" fill-opacity="0.35" stroke="#4fe3c1" stroke-width="1.2" stroke-opacity="0.8"/>
-  <polyline points="15,35 15,15 35,15" fill="none" stroke="#4fe3c1" stroke-width="2.5"/>
-  <polyline points="615,35 615,15 595,15" fill="none" stroke="#4fe3c1" stroke-width="2.5"/>
-  <polyline points="15,438 15,458 35,458" fill="none" stroke="#4fe3c1" stroke-width="2.5"/>
-  <polyline points="615,438 615,458 595,458" fill="none" stroke="#4fe3c1" stroke-width="2.5"/>
+  <rect x="15" y="15" width="600" height="443" rx="10" fill="#05061a" fill-opacity="0.35" stroke="#ff9a4d" stroke-width="1.2" stroke-opacity="0.8"/>
+  <polyline points="15,35 15,15 35,15" fill="none" stroke="#ff9a4d" stroke-width="2.5"/>
+  <polyline points="615,35 615,15 595,15" fill="none" stroke="#ff9a4d" stroke-width="2.5"/>
+  <polyline points="15,438 15,458 35,458" fill="none" stroke="#ff9a4d" stroke-width="2.5"/>
+  <polyline points="615,438 615,458 595,458" fill="none" stroke="#ff9a4d" stroke-width="2.5"/>
 
   <!-- header -->
-  <line x1="15" y1="43" x2="615" y2="43" stroke="#4fe3c1" stroke-opacity="0.35"/>
-  <text x="28" y="34" font-size="12" font-weight="bold" fill="#dfe6ff">▲ mission: NOOB · LVL 10 </text>
-  <text x="602" y="34" text-anchor="end" font-size="10" fill="#4fe3c1" opacity="0.7">2026-12-06 17:05 UTC</text>
+  <line x1="15" y1="43" x2="615" y2="43" stroke="#ff9a4d" stroke-opacity="0.35"/>
+  <text x="28" y="34" font-size="12" font-weight="bold" fill="#dfe6ff">▲ mission: ELDER · LVL 9 </text>
+  <text x="602" y="34" text-anchor="end" font-size="10" fill="#ff9a4d" opacity="0.7">2026-12-07 18:54 UTC</text>
 
-  <line x1="253" y1="52" x2="253" y2="450" stroke="#4fe3c1" stroke-opacity="0.25" stroke-dasharray="2 5"/>
+  <line x1="253" y1="52" x2="253" y2="450" stroke="#ff9a4d" stroke-opacity="0.25" stroke-dasharray="2 5"/>
 
   <!-- ══ PLANET ══ -->
   <circle cx="141" cy="186" r="72" fill="url(#halo)"/>
@@ -81,15 +81,15 @@ text { font-family: 'JetBrains Mono','Fira Code','Courier New',monospace; }
   <!-- ring (back half) -->
   <g transform="rotate(-18 141 186)">
     <ellipse cx="141" cy="186" rx="104" ry="24" fill="none" stroke="url(#ring)" stroke-width="5"/>
-    <ellipse cx="141" cy="186" rx="92" ry="20" fill="none" stroke="#4fe3c1" stroke-opacity="0.25" stroke-width="1.2"/>
+    <ellipse cx="141" cy="186" rx="92" ry="20" fill="none" stroke="#ff9a4d" stroke-opacity="0.25" stroke-width="1.2"/>
   </g>
 
   <!-- planet body: scrolling texture + sphere shading -->
   <g clip-path="url(#pc)">
-    <g transform="translate(83,128)"><g class="tex"><rect x="0" y="0" width="696" height="116" fill="url(#pbase)"/><rect x="0" y="84.8" width="696" height="13.8" fill="#4fe3c1" opacity="0.51"/><rect x="0" y="58.2" width="696" height="10.3" fill="#a8fff0" opacity="0.35"/><rect x="0" y="63.3" width="696" height="11.4" fill="#0f3d4a" opacity="0.30"/><rect x="0" y="48.3" width="696" height="14.1" fill="#0f3d4a" opacity="0.59"/><rect x="0" y="12.0" width="696" height="7.8" fill="#1f8a8a" opacity="0.47"/><rect x="0" y="93.7" width="696" height="15.2" fill="#4fe3c1" opacity="0.26"/><rect x="0" y="10.8" width="696" height="11.7" fill="#1f8a8a" opacity="0.38"/><rect x="0" y="14.4" width="696" height="13.6" fill="#1f8a8a" opacity="0.53"/><rect x="0" y="58.1" width="696" height="14.5" fill="#a8fff0" opacity="0.28"/><ellipse cx="222.1" cy="55.3" rx="13.6" ry="4.8" fill="#1f8a8a" opacity="0.75"/><ellipse cx="454.1" cy="55.3" rx="13.6" ry="4.8" fill="#1f8a8a" opacity="0.75"/><ellipse cx="686.1" cy="55.3" rx="13.6" ry="4.8" fill="#1f8a8a" opacity="0.75"/><ellipse cx="63.2" cy="65.1" rx="27.8" ry="4.8" fill="#0f3d4a" opacity="0.66"/><ellipse cx="295.2" cy="65.1" rx="27.8" ry="4.8" fill="#0f3d4a" opacity="0.66"/><ellipse cx="527.2" cy="65.1" rx="27.8" ry="4.8" fill="#0f3d4a" opacity="0.66"/><ellipse cx="165.6" cy="69.1" rx="11.2" ry="9.7" fill="#0f3d4a" opacity="0.68"/><ellipse cx="397.6" cy="69.1" rx="11.2" ry="9.7" fill="#0f3d4a" opacity="0.68"/><ellipse cx="629.6" cy="69.1" rx="11.2" ry="9.7" fill="#0f3d4a" opacity="0.68"/><ellipse cx="30.9" cy="48.5" rx="24.1" ry="8.7" fill="#0f3d4a" opacity="0.58"/><ellipse cx="262.9" cy="48.5" rx="24.1" ry="8.7" fill="#0f3d4a" opacity="0.58"/><ellipse cx="494.9" cy="48.5" rx="24.1" ry="8.7" fill="#0f3d4a" opacity="0.58"/><ellipse cx="217.0" cy="34.6" rx="27.5" ry="10.0" fill="#a8fff0" opacity="0.66"/><ellipse cx="449.0" cy="34.6" rx="27.5" ry="10.0" fill="#a8fff0" opacity="0.66"/><ellipse cx="681.0" cy="34.6" rx="27.5" ry="10.0" fill="#a8fff0" opacity="0.66"/><ellipse cx="110.4" cy="39.0" rx="27.4" ry="9.4" fill="#1f8a8a" opacity="0.48"/><ellipse cx="342.4" cy="39.0" rx="27.4" ry="9.4" fill="#1f8a8a" opacity="0.48"/><ellipse cx="574.4" cy="39.0" rx="27.4" ry="9.4" fill="#1f8a8a" opacity="0.48"/><ellipse cx="222.3" cy="14.9" rx="28.7" ry="7.6" fill="#0f3d4a" opacity="0.77"/><ellipse cx="454.3" cy="14.9" rx="28.7" ry="7.6" fill="#0f3d4a" opacity="0.77"/><ellipse cx="686.3" cy="14.9" rx="28.7" ry="7.6" fill="#0f3d4a" opacity="0.77"/><ellipse cx="155.0" cy="72.0" rx="14.1" ry="8.7" fill="#a8fff0" opacity="0.65"/><ellipse cx="387.0" cy="72.0" rx="14.1" ry="8.7" fill="#a8fff0" opacity="0.65"/><ellipse cx="619.0" cy="72.0" rx="14.1" ry="8.7" fill="#a8fff0" opacity="0.65"/><ellipse cx="139.2" cy="72.3" rx="27.1" ry="6.6" fill="#1f8a8a" opacity="0.57"/><ellipse cx="371.2" cy="72.3" rx="27.1" ry="6.6" fill="#1f8a8a" opacity="0.57"/><ellipse cx="603.2" cy="72.3" rx="27.1" ry="6.6" fill="#1f8a8a" opacity="0.57"/><ellipse cx="168.4" cy="75.9" rx="25.3" ry="9.4" fill="#0f3d4a" opacity="0.60"/><ellipse cx="400.4" cy="75.9" rx="25.3" ry="9.4" fill="#0f3d4a" opacity="0.60"/><ellipse cx="632.4" cy="75.9" rx="25.3" ry="9.4" fill="#0f3d4a" opacity="0.60"/><ellipse cx="77.8" cy="14.9" rx="25.4" ry="5.7" fill="#a8fff0" opacity="0.55"/><ellipse cx="309.8" cy="14.9" rx="25.4" ry="5.7" fill="#a8fff0" opacity="0.55"/><ellipse cx="541.8" cy="14.9" rx="25.4" ry="5.7" fill="#a8fff0" opacity="0.55"/><ellipse cx="105.0" cy="55.1" rx="16.8" ry="5.1" fill="#a8fff0" opacity="0.55"/><ellipse cx="337.0" cy="55.1" rx="16.8" ry="5.1" fill="#a8fff0" opacity="0.55"/><ellipse cx="569.0" cy="55.1" rx="16.8" ry="5.1" fill="#a8fff0" opacity="0.55"/><ellipse cx="114.5" cy="35.4" rx="13.6" ry="10.9" fill="#a8fff0" opacity="0.46"/><ellipse cx="346.5" cy="35.4" rx="13.6" ry="10.9" fill="#a8fff0" opacity="0.46"/><ellipse cx="578.5" cy="35.4" rx="13.6" ry="10.9" fill="#a8fff0" opacity="0.46"/><ellipse cx="16.1" cy="66.7" rx="24.6" ry="9.3" fill="#0f3d4a" opacity="0.72"/><ellipse cx="248.1" cy="66.7" rx="24.6" ry="9.3" fill="#0f3d4a" opacity="0.72"/><ellipse cx="480.1" cy="66.7" rx="24.6" ry="9.3" fill="#0f3d4a" opacity="0.72"/><ellipse cx="155.5" cy="39.2" rx="24.8" ry="10.1" fill="#0f3d4a" opacity="0.72"/><ellipse cx="387.5" cy="39.2" rx="24.8" ry="10.1" fill="#0f3d4a" opacity="0.72"/><ellipse cx="619.5" cy="39.2" rx="24.8" ry="10.1" fill="#0f3d4a" opacity="0.72"/><ellipse cx="153.0" cy="47.4" rx="24.7" ry="8.8" fill="#1f8a8a" opacity="0.56"/><ellipse cx="385.0" cy="47.4" rx="24.7" ry="8.8" fill="#1f8a8a" opacity="0.56"/><ellipse cx="617.0" cy="47.4" rx="24.7" ry="8.8" fill="#1f8a8a" opacity="0.56"/></g></g>
+    <g transform="translate(83,128)"><g class="tex"><rect x="0" y="0" width="696" height="116" fill="url(#pbase)"/><rect x="0" y="40.4" width="696" height="9.8" fill="#4a1a0c" opacity="0.51"/><rect x="0" y="25.7" width="696" height="5.8" fill="#ff9a4d" opacity="0.30"/><rect x="0" y="59.3" width="696" height="10.7" fill="#ffd9a8" opacity="0.51"/><rect x="0" y="89.3" width="696" height="13.0" fill="#ff9a4d" opacity="0.43"/><rect x="0" y="73.4" width="696" height="11.9" fill="#ffd9a8" opacity="0.53"/><rect x="0" y="19.5" width="696" height="9.9" fill="#b8481f" opacity="0.52"/><rect x="0" y="95.0" width="696" height="8.8" fill="#b8481f" opacity="0.40"/><rect x="0" y="71.7" width="696" height="6.9" fill="#4a1a0c" opacity="0.30"/><rect x="0" y="58.8" width="696" height="9.4" fill="#b8481f" opacity="0.35"/><ellipse cx="133.7" cy="70.6" rx="23.1" ry="9.8" fill="#2a0e08" opacity="0.63"/><ellipse cx="365.7" cy="70.6" rx="23.1" ry="9.8" fill="#2a0e08" opacity="0.63"/><ellipse cx="597.7" cy="70.6" rx="23.1" ry="9.8" fill="#2a0e08" opacity="0.63"/><ellipse cx="119.9" cy="78.5" rx="23.5" ry="9.2" fill="#2a0e08" opacity="0.81"/><ellipse cx="351.9" cy="78.5" rx="23.5" ry="9.2" fill="#2a0e08" opacity="0.81"/><ellipse cx="583.9" cy="78.5" rx="23.5" ry="9.2" fill="#2a0e08" opacity="0.81"/><ellipse cx="69.3" cy="50.6" rx="27.8" ry="5.8" fill="#2a0e08" opacity="0.82"/><ellipse cx="301.3" cy="50.6" rx="27.8" ry="5.8" fill="#2a0e08" opacity="0.82"/><ellipse cx="533.3" cy="50.6" rx="27.8" ry="5.8" fill="#2a0e08" opacity="0.82"/><ellipse cx="123.7" cy="63.5" rx="25.8" ry="4.3" fill="#2a0e08" opacity="0.75"/><ellipse cx="355.7" cy="63.5" rx="25.8" ry="4.3" fill="#2a0e08" opacity="0.75"/><ellipse cx="587.7" cy="63.5" rx="25.8" ry="4.3" fill="#2a0e08" opacity="0.75"/><ellipse cx="32.4" cy="68.3" rx="17.6" ry="7.7" fill="#ffd9a8" opacity="0.60"/><ellipse cx="264.4" cy="68.3" rx="17.6" ry="7.7" fill="#ffd9a8" opacity="0.60"/><ellipse cx="496.4" cy="68.3" rx="17.6" ry="7.7" fill="#ffd9a8" opacity="0.60"/><ellipse cx="229.8" cy="61.2" rx="24.9" ry="8.5" fill="#b8481f" opacity="0.68"/><ellipse cx="461.8" cy="61.2" rx="24.9" ry="8.5" fill="#b8481f" opacity="0.68"/><ellipse cx="693.8" cy="61.2" rx="24.9" ry="8.5" fill="#b8481f" opacity="0.68"/><ellipse cx="44.6" cy="83.5" rx="14.0" ry="6.9" fill="#ffd9a8" opacity="0.57"/><ellipse cx="276.6" cy="83.5" rx="14.0" ry="6.9" fill="#ffd9a8" opacity="0.57"/><ellipse cx="508.6" cy="83.5" rx="14.0" ry="6.9" fill="#ffd9a8" opacity="0.57"/><ellipse cx="4.7" cy="98.5" rx="13.8" ry="10.4" fill="#4a1a0c" opacity="0.68"/><ellipse cx="236.7" cy="98.5" rx="13.8" ry="10.4" fill="#4a1a0c" opacity="0.68"/><ellipse cx="468.7" cy="98.5" rx="13.8" ry="10.4" fill="#4a1a0c" opacity="0.68"/><ellipse cx="87.5" cy="59.1" rx="11.1" ry="10.7" fill="#2a0e08" opacity="0.74"/><ellipse cx="319.5" cy="59.1" rx="11.1" ry="10.7" fill="#2a0e08" opacity="0.74"/><ellipse cx="551.5" cy="59.1" rx="11.1" ry="10.7" fill="#2a0e08" opacity="0.74"/><ellipse cx="40.5" cy="67.2" rx="12.6" ry="9.3" fill="#b8481f" opacity="0.58"/><ellipse cx="272.5" cy="67.2" rx="12.6" ry="9.3" fill="#b8481f" opacity="0.58"/><ellipse cx="504.5" cy="67.2" rx="12.6" ry="9.3" fill="#b8481f" opacity="0.58"/><ellipse cx="12.4" cy="55.4" rx="16.6" ry="5.6" fill="#ffd9a8" opacity="0.83"/><ellipse cx="244.4" cy="55.4" rx="16.6" ry="5.6" fill="#ffd9a8" opacity="0.83"/><ellipse cx="476.4" cy="55.4" rx="16.6" ry="5.6" fill="#ffd9a8" opacity="0.83"/><ellipse cx="70.6" cy="10.6" rx="11.5" ry="6.8" fill="#ff9a4d" opacity="0.65"/><ellipse cx="302.6" cy="10.6" rx="11.5" ry="6.8" fill="#ff9a4d" opacity="0.65"/><ellipse cx="534.6" cy="10.6" rx="11.5" ry="6.8" fill="#ff9a4d" opacity="0.65"/><ellipse cx="215.6" cy="40.4" rx="22.9" ry="6.2" fill="#ffd9a8" opacity="0.63"/><ellipse cx="447.6" cy="40.4" rx="22.9" ry="6.2" fill="#ffd9a8" opacity="0.63"/><ellipse cx="679.6" cy="40.4" rx="22.9" ry="6.2" fill="#ffd9a8" opacity="0.63"/><ellipse cx="164.5" cy="69.8" rx="20.1" ry="6.9" fill="#4a1a0c" opacity="0.57"/><ellipse cx="396.5" cy="69.8" rx="20.1" ry="6.9" fill="#4a1a0c" opacity="0.57"/><ellipse cx="628.5" cy="69.8" rx="20.1" ry="6.9" fill="#4a1a0c" opacity="0.57"/><ellipse cx="117.0" cy="74.2" rx="12.2" ry="8.6" fill="#2a0e08" opacity="0.54"/><ellipse cx="349.0" cy="74.2" rx="12.2" ry="8.6" fill="#2a0e08" opacity="0.54"/><ellipse cx="581.0" cy="74.2" rx="12.2" ry="8.6" fill="#2a0e08" opacity="0.54"/><ellipse cx="107.5" cy="66.0" rx="24.2" ry="10.8" fill="#b8481f" opacity="0.67"/><ellipse cx="339.5" cy="66.0" rx="24.2" ry="10.8" fill="#b8481f" opacity="0.67"/><ellipse cx="571.5" cy="66.0" rx="24.2" ry="10.8" fill="#b8481f" opacity="0.67"/></g></g>
     <circle cx="141" cy="186" r="58" fill="url(#shade)"/>
   </g>
-  <circle cx="141" cy="186" r="58" fill="none" stroke="#4fe3c1" stroke-opacity="0.55" stroke-width="1.2"/>
+  <circle cx="141" cy="186" r="58" fill="none" stroke="#ff9a4d" stroke-opacity="0.55" stroke-width="1.2"/>
 
   <!-- ring (front half) -->
   <g transform="rotate(-18 141 186)">
@@ -105,35 +105,35 @@ text { font-family: 'JetBrains Mono','Fira Code','Courier New',monospace; }
 
   <!-- pet in a bubble -->
   <g class="bob">
-    <circle cx="141" cy="348" r="27" fill="#0b1030" fill-opacity="0.7" stroke="#4fe3c1" stroke-width="1.5"/>
+    <circle cx="141" cy="348" r="27" fill="#0b1030" fill-opacity="0.7" stroke="#ff9a4d" stroke-width="1.5"/>
     <path d="M 124 336 A 22 22 0 0 1 137 326" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
-    <text x="141" y="358" text-anchor="middle" font-size="28">🐲</text>
+    <text x="141" y="358" text-anchor="middle" font-size="28">🐍</text>
   </g>
-  <rect x="56" y="386" width="170" height="22" rx="11" fill="#4fe3c1" fill-opacity="0.15" stroke="#4fe3c1" stroke-opacity="0.5"/>
-  <text x="141" y="401" text-anchor="middle" font-size="10.5" fill="#dfe6ff">ELITE · 1.0y</text>
+  <rect x="56" y="386" width="170" height="22" rx="11" fill="#ff9a4d" fill-opacity="0.15" stroke="#ff9a4d" stroke-opacity="0.5"/>
+  <text x="141" y="401" text-anchor="middle" font-size="10.5" fill="#dfe6ff">ELITE · 10.8y</text>
 
   <!-- ══ STATS ══ -->
-  <text x="265" y="76" font-size="15" font-weight="bold" fill="#dfe6ff">&gt; unknown log</text>
-  <line x1="263" y1="90" x2="600" y2="90" stroke="#4fe3c1" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+  <text x="265" y="76" font-size="15" font-weight="bold" fill="#dfe6ff">&gt; Python log</text>
+  <line x1="263" y1="90" x2="600" y2="90" stroke="#ff9a4d" stroke-opacity="0.4" stroke-dasharray="3 3"/>
 
   <g transform="translate(265, 108)" font-size="12" fill="#c9d2ff">
-    <text x="0" y="9" opacity="0.7">hull</text><rect x="84" y="0" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="0" width="63.3" height="10" rx="5" fill="url(#barg)"/><text x="318" y="9" text-anchor="end" font-size="11" fill="#4fe3c1">33%</text><text x="0" y="31" opacity="0.7">hunger</text><rect x="84" y="22" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="22" width="0.0" height="10" rx="5" fill="url(#barg)"/><text x="318" y="31" text-anchor="end" font-size="11" fill="#4fe3c1">0%</text><text x="0" y="53" opacity="0.7">joy</text><rect x="84" y="44" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="44" width="0.0" height="10" rx="5" fill="url(#barg)"/><text x="318" y="53" text-anchor="end" font-size="11" fill="#4fe3c1">0%</text><text x="0" y="75" opacity="0.7">energy</text><rect x="84" y="66" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="66" width="190.0" height="10" rx="5" fill="url(#barg)"/><text x="318" y="75" text-anchor="end" font-size="11" fill="#4fe3c1">100%</text><text x="0" y="97" opacity="0.7">social</text><rect x="84" y="88" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="88" width="118.8" height="10" rx="5" fill="url(#barg)"/><text x="318" y="97" text-anchor="end" font-size="11" fill="#4fe3c1">1.25</text><text x="0" y="119" opacity="0.7">quality</text><rect x="84" y="110" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="110" width="0.0" height="10" rx="5" fill="url(#barg)"/><text x="318" y="119" text-anchor="end" font-size="11" fill="#4fe3c1">0.00</text>
+    <text x="0" y="9" opacity="0.7">hull</text><rect x="84" y="0" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="0" width="65.8" height="10" rx="5" fill="url(#barg)"/><text x="318" y="9" text-anchor="end" font-size="11" fill="#ff9a4d">35%</text><text x="0" y="31" opacity="0.7">hunger</text><rect x="84" y="22" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="22" width="7.3" height="10" rx="5" fill="url(#barg)"/><text x="318" y="31" text-anchor="end" font-size="11" fill="#ff9a4d">4%</text><text x="0" y="53" opacity="0.7">joy</text><rect x="84" y="44" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="44" width="0.0" height="10" rx="5" fill="url(#barg)"/><text x="318" y="53" text-anchor="end" font-size="11" fill="#ff9a4d">0%</text><text x="0" y="75" opacity="0.7">energy</text><rect x="84" y="66" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="66" width="190.0" height="10" rx="5" fill="url(#barg)"/><text x="318" y="75" text-anchor="end" font-size="11" fill="#ff9a4d">100%</text><text x="0" y="97" opacity="0.7">social</text><rect x="84" y="88" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="88" width="118.8" height="10" rx="5" fill="url(#barg)"/><text x="318" y="97" text-anchor="end" font-size="11" fill="#ff9a4d">1.25</text><text x="0" y="119" opacity="0.7">quality</text><rect x="84" y="110" width="190" height="10" rx="5" fill="#141a3a" stroke="#2a3366" stroke-width="0.8"/><rect x="84" y="110" width="162.5" height="10" rx="5" fill="url(#barg)"/><text x="318" y="119" text-anchor="end" font-size="11" fill="#ff9a4d">0.86</text>
   </g>
 
-  <line x1="263" y1="254" x2="600" y2="254" stroke="#4fe3c1" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+  <line x1="263" y1="254" x2="600" y2="254" stroke="#ff9a4d" stroke-opacity="0.4" stroke-dasharray="3 3"/>
 
   <g transform="translate(267, 276)" font-size="12.5" fill="#c9d2ff">
     <text x="0" y="0" font-size="11" opacity="0.5">$ cat activity.log</text>
-    <text x="0" y="22">STREAK=10d  •  COMMITS=843</text>
-    <text x="0" y="44">REAL_STARS=0  •  INFLATION=0</text>
+    <text x="0" y="22">STREAK=11d  •  COMMITS=845</text>
+    <text x="0" y="44">REAL_STARS=695  •  INFLATION=161</text>
     <text x="0" y="66" fill="#4fe39a">STATUS=quality_curator</text>
-    
+    <text x="0" y="84" fill="#ff7ad9" font-size="10">ISSUES=closed:1 • ratio:0.33 • score:1.10</text>
     <text x="0" y="106" fill="#ff7ad9">SEASON=Advent +1.3x 🎄</text>
   </g>
 
-  <line x1="263" y1="414" x2="600" y2="414" stroke="#4fe3c1" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+  <line x1="263" y1="414" x2="600" y2="414" stroke="#ff9a4d" stroke-opacity="0.4" stroke-dasharray="3 3"/>
 
   <g transform="translate(265, 424)">
-    <text x="0" y="16" font-size="13" font-weight="bold" fill="#dfe6ff">$ ./codey --launch <tspan fill="#4fe3c1">💀 👑 💎 🎯 🐛</tspan> <tspan class="cursor" fill="#4fe3c1">█</tspan></text>
+    <text x="0" y="16" font-size="13" font-weight="bold" fill="#dfe6ff">$ ./codey --launch <tspan fill="#ff9a4d">💀 👑 💎 🎯 🐛</tspan> <tspan class="cursor" fill="#ff9a4d">█</tspan></text>
   </g>
 </svg>

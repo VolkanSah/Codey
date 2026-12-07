@@ -1,11 +1,11 @@
 {
-  "health": 33.333333333333336,
-  "hunger": 0.0,
+  "health": 34.61666666666667,
+  "hunger": 3.8500000000000005,
   "happiness": 0.0,
   "energy": 100,
-  "level": 10,
-  "streak": 10,
-  "total_commits": 843,
+  "level": 9,
+  "streak": 11,
+  "total_commits": 845,
   "mood": "elite",
   "rpg_stats": {},
   "achievements": [
@@ -17,15 +17,6 @@
     "\ud83d\udc1b Bug Slayer"
   ],
   "history": [
-    {
-      "timestamp": "2026-11-06T14:01:19.957013+00:00",
-      "daily_commits": 0,
-      "daily_prs": 0,
-      "health": 12.788749999999999,
-      "mood": "struggling",
-      "streak": 4,
-      "tier": "elder"
-    },
     {
       "timestamp": "2026-11-07T12:45:18.075900+00:00",
       "daily_commits": 33,
@@ -286,39 +277,46 @@
       "mood": "elite",
       "streak": 11,
       "tier": "noob"
+    },
+    {
+      "timestamp": "2026-12-07T18:54:44.806462+00:00",
+      "daily_commits": 2,
+      "daily_prs": 0,
+      "health": 33.333333333333336,
+      "mood": "elite",
+      "streak": 10,
+      "tier": "elder"
     }
   ],
   "brutal_stats": {
-    "tier": "noob",
-    "github_years": 1,
+    "tier": "elder",
+    "github_years": 10.76249144421629,
     "social_score": 1.25,
     "social_penalties": [],
     "social_bonuses": [
       "quality_curator"
     ],
-    "avg_repo_quality": 0.0,
+    "avg_repo_quality": 0.855000000000001,
     "commit_quality_score": 1.0,
     "commit_quality_penalties": [],
     "commit_quality_bonuses": [],
     "multipliers": {
-      "xp": 1.25,
-      "decay": 0.95,
-      "requirements": 1.0
+      "xp": 0.25,
+      "decay": 0.8,
+      "requirements": 4.0
     },
-    "total_stars": 0,
-    "self_starred_count": 0,
+    "total_stars": 695,
+    "self_starred_count": 161,
     "language_diversity_penalty": 1.0,
-    "xp_earned": 0.0,
-    "dominant_language": "unknown",
-    "issues_closed": 0,
-    "issue_close_ratio": 0,
-    "issue_score": 1.0,
+    "xp_earned": 7.700000000000001,
+    "dominant_language": "Python",
+    "issues_closed": 1,
+    "issue_close_ratio": 0.3333333333333333,
+    "issue_score": 1.1,
     "can_prestige": false,
     "prestige_missing": [
-      "min_years",
-      "min_repo_quality",
-      "min_total_stars"
+      "Need Level 10"
     ]
   },
-  "last_update": "2026-12-06T15:27:19.146540+00:00"
+  "last_update": "2026-12-07T18:54:44.806462+00:00"
 }
