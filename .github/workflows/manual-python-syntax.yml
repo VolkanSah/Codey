@@ -1,0 +1,189 @@
+name: Manual Python checks (report only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Collect reports without running application code
+        # Custom template on purpose: plain "bash" adds -e, which aborts the step
+        # on the first scanner exit code 1 (= findings) before status.json exists.
+        shell: bash {0}
+        run: |
+          set -u -o pipefail
+          mkdir -p reports
+          reports="$GITHUB_WORKSPACE/reports"
+
+          project=""
+          for candidate in "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/new_pyfun"; do
+            if [ -f "$candidate/requirements.txt" ] && [ -f "$candidate/main.py" ]; then
+              project="$candidate"
+              break
+            fi
+          done
+          if [ -z "$project" ]; then
+            echo 'Project root not found: main.py and requirements.txt must be together.' > "$reports/project-error.txt"
+          fi
+          printf 'Project: %s\nGit SHA: %s\n' "$project" "$GITHUB_SHA" > "$reports/context.txt"
+
+          syntax_rc=99
+          bandit_rc=99
+          audit_rc=99
+          install_rc=99
+
+          if [ -n "$project" ]; then
+            # One discovery for every check: new files are picked up automatically
+            # and syntax, bandit and the coverage cross-check see the same list.
+            python - "$project" "$reports/pyfiles.txt" > "$reports/syntax.txt" 2>&1 <<'PY'
+          import ast
+          import sys
+          from pathlib import Path
+
+          EXCLUDE_DIRS = {'.git', '.venv', 'venv', '__pycache__', 'pydeps',
+                          'node_modules', 'site-packages', 'reports', 'new_pyfun_002'}
+          root = Path(sys.argv[1])
+          paths = sorted(p for p in root.rglob('*.py')
+                         if not EXCLUDE_DIRS.intersection(p.relative_to(root).parts))
+          Path(sys.argv[2]).write_text(''.join(f'{p.relative_to(root).as_posix()}\n' for p in paths),
+                                       encoding='utf-8')
+          if not paths:
+              raise SystemExit('No Python files found')
+          failures = []
+          for path in paths:
+              try:
+                  ast.parse(path.read_text(encoding='utf-8'), filename=str(path))
+              except (SyntaxError, UnicodeError) as exc:
+                  failures.append(f'{path.relative_to(root)}: {exc}')
+          if failures:
+              raise SystemExit('\n'.join(failures))
+          print(f'Syntax OK: {len(paths)} files; no application code executed')
+          PY
+            syntax_rc=$?
+
+            python -m pip install 'bandit>=1.8,<2' 'pip-audit>=2.9,<3' > "$reports/install.log" 2>&1
+            install_rc=$?
+
+            if [ "$install_rc" -eq 0 ]; then
+              if [ -s "$reports/pyfiles.txt" ]; then
+                mapfile -t pyfiles < "$reports/pyfiles.txt"
+                (cd "$project" && bandit -ll -f json -o "$reports/bandit.json" "${pyfiles[@]}") > "$reports/bandit.log" 2>&1
+                bandit_rc=$?
+              fi
+
+              audit_args=()
+              while IFS= read -r req; do
+                audit_args+=(-r "$req")
+              done < <(find "$project" -maxdepth 1 -name 'requirements*.txt' | sort)
+              if [ "${#audit_args[@]}" -gt 0 ]; then
+                python -m pip_audit "${audit_args[@]}" -f json -o "$reports/pip-audit.json" > "$reports/pip-audit.log" 2>&1
+                audit_rc=$?
+              fi
+            fi
+          fi
+
+          export PROJECT_PATH="$project" SYNTAX_RC="$syntax_rc" BANDIT_RC="$bandit_rc" AUDIT_RC="$audit_rc" INSTALL_RC="$install_rc"
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          MAX_LISTED = 50
+          root = Path('reports')
+          codes = {name: int(os.environ[key]) for name, key in (
+              ('syntax', 'SYNTAX_RC'), ('bandit', 'BANDIT_RC'),
+              ('pip_audit', 'AUDIT_RC'), ('install', 'INSTALL_RC'))}
+
+          def readable_json(name):
+              try:
+                  return json.loads((root / name).read_text())
+              except (OSError, ValueError):
+                  return None
+
+          def line_count(name):
+              try:
+                  return len((root / name).read_text().splitlines())
+              except OSError:
+                  return None
+
+          bandit = readable_json('bandit.json')
+          audit = readable_json('pip-audit.json')
+          files_expected = line_count('pyfiles.txt')
+          files_bandit = None
+          if isinstance(bandit, dict) and isinstance(bandit.get('metrics'), dict):
+              files_bandit = len([k for k in bandit['metrics'] if k != '_totals'])
+          coverage_ok = files_expected is not None and files_expected == files_bandit
+
+          scanner_error = (not os.environ['PROJECT_PATH'] or codes['install'] != 0
+                           or codes['bandit'] not in (0, 1) or codes['pip_audit'] not in (0, 1)
+                           or not isinstance(bandit, dict) or not isinstance(audit, dict)
+                           or not coverage_ok)
+          findings = (codes['syntax'] != 0 or codes['bandit'] == 1 or codes['pip_audit'] == 1)
+          state = 'scan_error' if scanner_error else 'findings' if findings else 'clean'
+
+          bandit_results = bandit.get('results', []) if isinstance(bandit, dict) else []
+          audit_deps = audit.get('dependencies', []) if isinstance(audit, dict) else []
+          vulnerable = [d for d in audit_deps if isinstance(d, dict) and d.get('vulns')]
+
+          report = {'state': state, 'codes': codes,
+                    'files_expected': files_expected, 'files_bandit': files_bandit,
+                    'coverage_ok': coverage_ok,
+                    'bandit_findings': len(bandit_results) if isinstance(bandit, dict) else None,
+                    'vulnerable_dependencies': len(vulnerable) if isinstance(audit, dict) else None,
+                    'project': os.environ['PROJECT_PATH'], 'commit': os.environ['GITHUB_SHA']}
+          (root / 'status.json').write_text(json.dumps(report, indent=2) + '\n')
+
+          lines = [f'### Python checks: {state.upper()}',
+                   'This workflow reports findings; green GitHub status is NOT a security approval.',
+                   'Download the python-check-reports artifact and read status.json before any action.',
+                   f'Exit codes: {codes}',
+                   f'Files: {files_expected} listed, {files_bandit} scanned by Bandit, coverage_ok={coverage_ok}']
+          # Location and rule id only: no code snippets in the job summary.
+          if bandit_results:
+              lines.append('')
+              lines.append('Bandit:')
+              for r in bandit_results[:MAX_LISTED]:
+                  lines.append(f"- {r.get('filename')}:{r.get('line_number')} "
+                               f"{r.get('issue_severity')}/{r.get('issue_confidence')} {r.get('test_id')}")
+              if len(bandit_results) > MAX_LISTED:
+                  lines.append(f'- ... {len(bandit_results) - MAX_LISTED} more in bandit.json')
+          if vulnerable:
+              lines.append('')
+              lines.append('pip-audit:')
+              for d in vulnerable[:MAX_LISTED]:
+                  ids = ', '.join(str(v.get('id')) for v in d['vulns'])
+                  lines.append(f"- {d.get('name')}=={d.get('version')}: {ids}")
+              if len(vulnerable) > MAX_LISTED:
+                  lines.append(f'- ... {len(vulnerable) - MAX_LISTED} more in pip-audit.json')
+          summary = '\n'.join(lines) + '\n'
+
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
+              out.write(summary)
+          print(summary)
+          if state != 'clean':
+              print(f'::warning::Scan state {state}; review artifact before proceeding. Do not deploy automatically.')
+          PY
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: python-check-reports
+          path: reports/
+          if-no-files-found: warn
+          retention-days: 7
