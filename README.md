@@ -419,6 +419,17 @@ see [.codey_themes](.codey_themes) folder
 
 <details>
 <summary> - Changelog - </summary> 
+
+
+[2.2.4]
+
+- [CHANGE] RUN GUARD no longer blocks API calls — GitHub data is refreshed on every normal run
+- [FIX] Game progression remains calendar-day based; same-day reruns do not add XP, streaks or decay twice
+- [NEW] Same-day reruns reload the selected theme and regenerate the SVG without advancing game state
+- [NEW] --preview renders codey-preview.svg from codey.json without API calls or save-state changes
+- [FIX] API failures keep the last known-good codey.json and codey.svg instead of overwriting them with empty or partial data
+- [FIX] Atomic writes for codey.json and codey.svg to reduce the risk of incomplete files
+
   
 ### [2.2.3]
 - [NEW] RUN GUARD — skips all API calls if already updated today (calendar-day based)
