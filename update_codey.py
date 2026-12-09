@@ -31,6 +31,7 @@ import json
 import os
 import sys
 import argparse
+import copy
 from datetime import datetime, timedelta, timezone
 from collections import Counter
 
@@ -989,6 +990,18 @@ def _daily_activity(all_time_data):
     }
 
 
+def _fresh_metrics_for_render(codey, daily_activity, all_time_data, user_data):
+    """Refresh live metadata in the SVG without persisting a second game tick."""
+    probe = update_brutal_stats(
+        copy.deepcopy(codey), daily_activity, all_time_data, user_data
+    )
+    display_codey = copy.deepcopy(codey)
+    # Only the API-derived snapshot is refreshed. Persistent needs, level,
+    # streak, mood, achievements, history and last_update remain unchanged.
+    display_codey['brutal_stats'] = probe.get('brutal_stats', {})
+    return display_codey
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description='Update Codey without same-day state duplication.')
     parser.add_argument(
@@ -1023,12 +1036,9 @@ def main(argv=None):
         print("⚠️ GitHub returned no user data; keeping the last-good files.", file=sys.stderr)
         return 2
 
-    # Repeated/manual workflow runs may refresh the API data, but only the first
-    # successful run per UTC date advances XP, streak, hunger, mood, etc.
-    if _processed_today(codey):
-        print("⏭️ Game state already advanced today. Use --preview for theme testing.")
-        return 0
-
+    # Always render after a successful API read. Only the first successful run
+    # per UTC date advances persistent XP, streak, needs, mood, etc.; same-day
+    # reruns refresh the SVG/theme without applying another game tick.
     daily_activity = _daily_activity(all_time_data)
     issue_data = all_time_data.get('issue_data', {})
     print(f"Daily activity: {all_time_data.get('daily_commits', 0)} commits, {all_time_data.get('daily_prs', 0)} PRs")
@@ -1036,21 +1046,31 @@ def main(argv=None):
     print(f"Commit Quality: {all_time_data.get('commit_quality', {}).get('quality_score', 1.0):.2f}")
     print(f"Issue Score:    {issue_data.get('score', 1.0):.2f}")
 
-    updated = update_brutal_stats(codey, daily_activity, all_time_data, user_data)
+    already_processed = _processed_today(codey)
+    updated = None
+    if already_processed:
+        print("⏭️ Game state already advanced today; refreshing theme/SVG only.")
+        render_codey = _fresh_metrics_for_render(
+            codey, daily_activity, all_time_data, user_data
+        )
+    else:
+        updated = update_brutal_stats(codey, daily_activity, all_time_data, user_data)
+        render_codey = updated
 
-    # Generate the SVG before committing either file so theme/render errors do
-    # not advance the persistent save on their own.
+    # Generate the SVG before writing the persistent save so theme/render errors
+    # do not advance the game state on their own.
     seasonal_bonus = get_seasonal_bonus()
     theme, cycles = load_theme_config()
     generate_fn = load_generate_fn(theme)
-    svg = generate_fn(updated, seasonal_bonus, cycles)
+    svg = generate_fn(render_codey, seasonal_bonus, cycles)
 
-    json_text = json.dumps(updated, indent=2, ensure_ascii=False) + '\n'
-    _atomic_write('codey.json', json_text)
+    if updated is not None:
+        json_text = json.dumps(updated, indent=2, ensure_ascii=False) + '\n'
+        _atomic_write('codey.json', json_text)
+        print("💾 codey.json written atomically.")
     _atomic_write('codey.svg', svg)
-    print("💾 codey.json written atomically.")
     print(f"🎨 codey.svg written (theme={theme}, cycles={cycles}).")
-    print("✅ Daily update complete.")
+    print("✅ Update complete.")
     return 0
 
 
