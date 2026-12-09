@@ -30,6 +30,7 @@ import requests
 import json
 import os
 import sys
+import argparse
 from datetime import datetime, timedelta, timezone
 from collections import Counter
 
@@ -145,6 +146,22 @@ def get_json_safe(url, params=None):
         print(f"Response from {url} is not JSON.", file=sys.stderr)
         return False, r.text
 
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# TEST RUNNER SAFETY WRAPPER
+# Existing API/business functions below are preserved. This wrapper only records
+# failed API requests so the runner can keep the last-good save instead of
+# treating an API/auth error as real zero stats.
+# ─────────────────────────────────────────────────────────────────────────────
+_ORIGINAL_GET_JSON_SAFE = get_json_safe
+API_FAILURES = []
+
+def get_json_safe(url, params=None):
+    ok, data = _ORIGINAL_GET_JSON_SAFE(url, params=params)
+    if not ok:
+        API_FAILURES.append(url)
+    return ok, data
 
 
 # own stared 
@@ -907,73 +924,135 @@ def load_generate_fn(theme: str):
     raise FileNotFoundError(f"No valid theme found for '{theme}' — check .codey_themes/")
 
 
-# ─────────────────────────────────────────────
-# MAIN RUN
-# ─────────────────────────────────────────────
-if __name__ == "__main__":
-    print("🔥 Updating BRUTAL Codey...")
+# ─────────────────────────────────────────────────────────────────────────────
+# TEST RUNNER
+#
+# Default mode: fetch fresh GitHub data every run, but advance the persistent
+# game state at most once per UTC calendar day.
+# --preview: render the selected theme from codey.json without API calls and
+#            without changing codey.json or the canonical codey.svg.
+#
+# No 7-day deletion/reset is implemented here: the expiry policy needs an
+# explicit decision. On API failure the last-good JSON/SVG are left untouched.
+# ─────────────────────────────────────────────────────────────────────────────
 
-    # ── GUARD FIRST — skip all API calls if not due ──
-    codey = load_codey()
-    should_update, hours_since = should_run_full_update(codey)
+def _utc_today():
+    return datetime.now(timezone.utc).date()
 
-    if not should_update:
-        print(f"⏭️ Last update was {hours_since:.1f}h ago — skipping all API calls.")
-    else:
-        # ── API calls only when needed ────────────────
-        user_data     = get_user_data(OWNER)
-        all_time_data = get_all_data_for_user(OWNER)
 
-        raw_commits = all_time_data.get('daily_commits', 0)
-        raw_prs     = all_time_data.get('daily_prs', 0)
+def _processed_today(codey):
+    last = codey.get('last_update')
+    if not last:
+        return False
+    try:
+        last_dt = datetime.fromisoformat(last.replace('Z', '+00:00'))
+        if last_dt.tzinfo is None:
+            last_dt = last_dt.replace(tzinfo=timezone.utc)
+        return last_dt.astimezone(timezone.utc).date() == _utc_today()
+    except (TypeError, ValueError):
+        return False
 
-        if is_weekend_warrior():
-            print("🎯 Weekend Warrior bonus activated!")
-            display_commits = int(raw_commits * GAME_BALANCE['WEEKEND_BONUS'])
-            display_prs     = int(raw_prs     * GAME_BALANCE['WEEKEND_BONUS'])
-        else:
-            display_commits = raw_commits
-            display_prs     = raw_prs
 
-        daily_activity = {
-            'commits':     display_commits,
-            'prs':         display_prs,
-            'raw_commits': raw_commits,
-        }
+def _atomic_write(path, content):
+    tmp_path = f'{path}.tmp'
+    with open(tmp_path, 'w', encoding='utf-8') as f:
+        f.write(content)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp_path, path)
 
-        print(f"Daily activity: {raw_commits} commits, {raw_prs} PRs (raw)")
-        print(f"  After bonus:  {display_commits} commits, {display_prs} PRs")
-        print(f"Repo Quality:   {all_time_data.get('avg_repo_quality', 0):.2f}")
-        print(f"Commit Quality: {all_time_data.get('commit_quality', {}).get('quality_score', 1.0):.2f}")
-        issue_data = all_time_data.get('issue_data', {})
-        print(f"Issue Score:    {issue_data.get('score', 1.0):.2f} "
-              f"(closed: {issue_data.get('closed', 0)}, ratio: {issue_data.get('close_ratio', 0):.2f})")
 
-        codey = update_brutal_stats(codey, daily_activity, all_time_data, user_data)
-        with open('codey.json', 'w') as f:
-            json.dump(codey, f, indent=2)
-        print("\n💾 codey.json written.")
-        brutal = codey.get('brutal_stats', {})
-        print(f"\n🔥 BRUTAL UPDATE COMPLETE:")
-        print(f"  Tier:         {brutal.get('tier', '?').upper()} ({brutal.get('github_years', 0):.1f} years)")
-        print(f"  Health:       {codey['health']:.0f}% | Energy: {codey['energy']:.0f}% | Mood: {codey['mood']}")
-        print(f"  Social Score: {brutal.get('social_score', 1.0):.2f}x | XP Today: {brutal.get('xp_earned', 0):.0f}")
-        print(f"  Social+:      {brutal.get('social_bonuses', [])} | Social-: {brutal.get('social_penalties', [])}")
-        print(f"  Self-starred: {brutal.get('self_starred_count', 0)} repos")
-        print(f"  Issues:       closed={brutal.get('issues_closed', 0)}, score={brutal.get('issue_score', 1.0):.2f}")
-        if brutal.get('can_prestige'):
-            print("  🌟 PRESTIGE READY! 🌟")
-        else:
-            print(f"  Prestige missing: {', '.join(brutal.get('prestige_missing', []))}")
-
-    # ── ALWAYS: render SVG with current or cached data ──
+def _render_svg(codey, output_path):
     seasonal_bonus = get_seasonal_bonus()
     if seasonal_bonus:
         print(f"  Seasonal: {seasonal_bonus['name']} {seasonal_bonus['emoji']} ({seasonal_bonus['multiplier']}x)")
     theme, cycles = load_theme_config()
-    generate_fn   = load_generate_fn(theme)
-    svg           = generate_fn(codey, seasonal_bonus, cycles)
-    with open('codey.svg', 'w', encoding='utf-8') as f:
-        f.write(svg)
-    print("🎨 codey.svg written.")
-    print("\n💀 BRUTAL Codey update finished. Only the strong survive! 💀")
+    generate_fn = load_generate_fn(theme)
+    svg = generate_fn(codey, seasonal_bonus, cycles)
+    _atomic_write(output_path, svg)
+    print(f"🎨 {output_path} written (theme={theme}, cycles={cycles}).")
+
+
+def _daily_activity(all_time_data):
+    raw_commits = all_time_data.get('daily_commits', 0)
+    raw_prs = all_time_data.get('daily_prs', 0)
+    if is_weekend_warrior():
+        print("🎯 Weekend Warrior bonus activated!")
+        display_commits = int(raw_commits * GAME_BALANCE['WEEKEND_BONUS'])
+        display_prs = int(raw_prs * GAME_BALANCE['WEEKEND_BONUS'])
+    else:
+        display_commits, display_prs = raw_commits, raw_prs
+    return {
+        'commits': display_commits,
+        'prs': display_prs,
+        'raw_commits': raw_commits,
+    }
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description='Update Codey without same-day state duplication.')
+    parser.add_argument(
+        '--preview', action='store_true',
+        help='render codey-preview.svg from the saved codey.json; no API calls or state changes',
+    )
+    args = parser.parse_args(argv)
+
+    codey = load_codey()
+
+    if args.preview:
+        _render_svg(codey, 'codey-preview.svg')
+        print('👀 Preview only: codey.json and codey.svg were not changed.')
+        return 0
+
+    # Always attempt a fresh API read in normal mode. The old RUN GUARD remains
+    # available as a function, but is intentionally not used to block refreshes.
+    API_FAILURES.clear()
+    print("🔥 Updating Codey from fresh GitHub data...")
+    user_data = get_user_data(OWNER)
+    all_time_data = get_all_data_for_user(OWNER)
+
+    # Do not feed empty/default values into the game engine after auth, network,
+    # or rate-limit errors. This keeps the last-good save and SVG intact.
+    if API_FAILURES:
+        print(f"⚠️ {len(API_FAILURES)} API request(s) failed; keeping the last-good codey.json/codey.svg.", file=sys.stderr)
+        for failed_url in API_FAILURES[:5]:
+            print(f"   - {failed_url}", file=sys.stderr)
+        return 2
+
+    if not user_data:
+        print("⚠️ GitHub returned no user data; keeping the last-good files.", file=sys.stderr)
+        return 2
+
+    # Repeated/manual workflow runs may refresh the API data, but only the first
+    # successful run per UTC date advances XP, streak, hunger, mood, etc.
+    if _processed_today(codey):
+        print("⏭️ Game state already advanced today. Use --preview for theme testing.")
+        return 0
+
+    daily_activity = _daily_activity(all_time_data)
+    issue_data = all_time_data.get('issue_data', {})
+    print(f"Daily activity: {all_time_data.get('daily_commits', 0)} commits, {all_time_data.get('daily_prs', 0)} PRs")
+    print(f"Repo Quality:   {all_time_data.get('avg_repo_quality', 0):.2f}")
+    print(f"Commit Quality: {all_time_data.get('commit_quality', {}).get('quality_score', 1.0):.2f}")
+    print(f"Issue Score:    {issue_data.get('score', 1.0):.2f}")
+
+    updated = update_brutal_stats(codey, daily_activity, all_time_data, user_data)
+
+    # Generate the SVG before committing either file so theme/render errors do
+    # not advance the persistent save on their own.
+    seasonal_bonus = get_seasonal_bonus()
+    theme, cycles = load_theme_config()
+    generate_fn = load_generate_fn(theme)
+    svg = generate_fn(updated, seasonal_bonus, cycles)
+
+    json_text = json.dumps(updated, indent=2, ensure_ascii=False) + '\n'
+    _atomic_write('codey.json', json_text)
+    _atomic_write('codey.svg', svg)
+    print("💾 codey.json written atomically.")
+    print(f"🎨 codey.svg written (theme={theme}, cycles={cycles}).")
+    print("✅ Daily update complete.")
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
