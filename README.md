@@ -19,16 +19,6 @@
 
 
 ---
-> [!IMPORTANT]
-> Codey is under active development — always use the latest release from [Codey's Lab](https://github.com/Codey-LAB/Codey) *(stable builds land here first)*.
-> This repo ([DEV-Codey](https://github.com/VolkanSah/Codey)) is where the chaos happens. 🔬
-
-
-
-
-
-
----
 
 
 
