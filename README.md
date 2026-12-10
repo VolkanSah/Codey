@@ -698,30 +698,7 @@ That's Codey. That's Wall of Shames. That's why.
 
 ---
 
-<details>
-<summary>- AI Usage - please read the truth -</summary>
 
-AI is just a child — a child who grows up with your whole bullshit.
-Now they start on GitHub and GitLab too. So here's what you learn from me:
-
-##### Yes, I used AI. No, I don't care who knows. Cause I am not a kiddie!
-
-**Gemini** — documentation drafts, boring cleanup work. Gemini is stupid for devs, GPT is even worse!  
-**Claude** — architecture brainstorming, 2am brain freeze moments. Sometimes he gets crazy but I feel with him :D  
-**Me** — everything that actually matters. Just me. Your nightmare or your best friend — choose yourself :D
-
-##### Note for Wannabes and Marketing Gurus:
-
-This is exactly how AI should be used —
-as a tool by someone who knows what they're doing,
-not as a replacement for thinking.
-
-Codey detects AI-generated fake repos.
-Transparency is the least I can do.
-
-**The logic is mine. The coffee was real. The Codey is honest.**
-
-</details>
 
 ### If you love Codey & Cuty then give them a Hug! 
 ⭐ [Star this repo](https://github.com/VolkanSah/Codey) if Codey made you cry (in a good way)  
