@@ -1,12 +1,12 @@
 {
-  "health": 25.0,
-  "hunger": 30.0,
+  "health": 16.889583333333334,
+  "hunger": 23.16875,
   "happiness": 0.0,
-  "energy": 45.0,
+  "energy": 27.5,
   "level": 9,
-  "streak": 12,
-  "total_commits": 877,
-  "mood": "elite",
+  "streak": 13,
+  "total_commits": 886,
+  "mood": "struggling",
   "rpg_stats": {},
   "achievements": [
     "🧙‍♂️ Elder Council",
@@ -17,15 +17,6 @@
     "🐛 Bug Slayer"
   ],
   "history": [
-    {
-      "timestamp": "2026-11-10T14:39:14.407816+00:00",
-      "daily_commits": 25,
-      "daily_prs": 0,
-      "health": 21.42166666666667,
-      "mood": "struggling",
-      "streak": 4,
-      "tier": "elder"
-    },
     {
       "timestamp": "2026-11-11T13:54:37.448210+00:00",
       "daily_commits": 90,
@@ -286,11 +277,20 @@
       "mood": "elite",
       "streak": 11,
       "tier": "elder"
+    },
+    {
+      "timestamp": "2026-12-11T23:06:44.975513+00:00",
+      "daily_commits": 9,
+      "daily_prs": 0,
+      "health": 25.0,
+      "mood": "elite",
+      "streak": 12,
+      "tier": "elder"
     }
   ],
   "brutal_stats": {
     "tier": "elder",
-    "github_years": 10.770704996577686,
+    "github_years": 10.77344284736482,
     "social_score": 1.25,
     "social_penalties": [],
     "social_bonuses": [
@@ -310,15 +310,15 @@
     "total_stars": 694,
     "self_starred_count": 160,
     "language_diversity_penalty": 1.0,
-    "xp_earned": 60.0,
+    "xp_earned": 26.3375,
     "dominant_language": "Python",
-    "issues_closed": 0,
-    "issue_close_ratio": 0.0,
-    "issue_score": 1.0,
+    "issues_closed": 1,
+    "issue_close_ratio": 0.25,
+    "issue_score": 1.075,
     "can_prestige": false,
     "prestige_missing": [
       "Need Level 10"
     ]
   },
-  "last_update": "2026-12-10T22:14:55.004313+00:00"
+  "last_update": "2026-12-11T23:06:44.975513+00:00"
 }
