@@ -1,11 +1,11 @@
 {
-  "health": 16.889583333333334,
-  "hunger": 23.16875,
+  "health": 6.54175,
+  "hunger": 19.62525,
   "happiness": 0.0,
-  "energy": 27.5,
+  "energy": 0,
   "level": 9,
-  "streak": 13,
-  "total_commits": 886,
+  "streak": 14,
+  "total_commits": 895,
   "mood": "struggling",
   "rpg_stats": {},
   "achievements": [
@@ -17,15 +17,6 @@
     "🐛 Bug Slayer"
   ],
   "history": [
-    {
-      "timestamp": "2026-11-11T13:54:37.448210+00:00",
-      "daily_commits": 90,
-      "daily_prs": 0,
-      "health": 20.50166666666667,
-      "mood": "struggling",
-      "streak": 5,
-      "tier": "elder"
-    },
     {
       "timestamp": "2026-11-12T14:36:50.528921+00:00",
       "daily_commits": 38,
@@ -286,11 +277,20 @@
       "mood": "elite",
       "streak": 12,
       "tier": "elder"
+    },
+    {
+      "timestamp": "2026-12-12T21:52:53.164739+00:00",
+      "daily_commits": 13,
+      "daily_prs": 0,
+      "health": 16.889583333333334,
+      "mood": "struggling",
+      "streak": 13,
+      "tier": "elder"
     }
   ],
   "brutal_stats": {
     "tier": "elder",
-    "github_years": 10.77344284736482,
+    "github_years": 10.77618069815195,
     "social_score": 1.25,
     "social_penalties": [],
     "social_bonuses": [
@@ -309,16 +309,16 @@
     },
     "total_stars": 694,
     "self_starred_count": 160,
-    "language_diversity_penalty": 1.0,
-    "xp_earned": 26.3375,
+    "language_diversity_penalty": 0.9,
+    "xp_earned": 32.913000000000004,
     "dominant_language": "Python",
     "issues_closed": 1,
-    "issue_close_ratio": 0.25,
-    "issue_score": 1.075,
+    "issue_close_ratio": 0.2,
+    "issue_score": 1.06,
     "can_prestige": false,
     "prestige_missing": [
       "Need Level 10"
     ]
   },
-  "last_update": "2026-12-11T23:06:44.975513+00:00"
+  "last_update": "2026-12-12T21:52:53.164739+00:00"
 }
