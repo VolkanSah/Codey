@@ -1,11 +1,11 @@
 {
-  "health": 6.54175,
-  "hunger": 19.62525,
+  "health": 4.968749999999998,
+  "hunger": 14.906249999999995,
   "happiness": 0.0,
   "energy": 0,
-  "level": 9,
-  "streak": 14,
-  "total_commits": 895,
+  "level": 10,
+  "streak": 15,
+  "total_commits": 907,
   "mood": "struggling",
   "rpg_stats": {},
   "achievements": [
@@ -17,15 +17,6 @@
     "🐛 Bug Slayer"
   ],
   "history": [
-    {
-      "timestamp": "2026-11-12T14:36:50.528921+00:00",
-      "daily_commits": 38,
-      "daily_prs": 0,
-      "health": 33.333333333333336,
-      "mood": "exhausted",
-      "streak": 6,
-      "tier": "elder"
-    },
     {
       "timestamp": "2026-11-13T14:21:09.174930+00:00",
       "daily_commits": 13,
@@ -286,39 +277,46 @@
       "mood": "struggling",
       "streak": 13,
       "tier": "elder"
+    },
+    {
+      "timestamp": "2026-12-13T21:09:46.849139+00:00",
+      "daily_commits": 18,
+      "daily_prs": 0,
+      "health": 6.54175,
+      "mood": "struggling",
+      "streak": 14,
+      "tier": "elder"
     }
   ],
   "brutal_stats": {
     "tier": "elder",
-    "github_years": 10.77618069815195,
+    "github_years": 10.778918548939084,
     "social_score": 1.25,
     "social_penalties": [],
     "social_bonuses": [
       "quality_curator"
     ],
     "avg_repo_quality": 0.8539568345323751,
-    "commit_quality_score": 1.0,
-    "commit_quality_penalties": [],
-    "commit_quality_bonuses": [
-      "clean_history"
+    "commit_quality_score": 0.6499999999999997,
+    "commit_quality_penalties": [
+      "lazy_messages"
     ],
+    "commit_quality_bonuses": [],
     "multipliers": {
       "xp": 0.25,
       "decay": 0.8,
       "requirements": 4.0
     },
-    "total_stars": 694,
+    "total_stars": 695,
     "self_starred_count": 160,
     "language_diversity_penalty": 0.9,
-    "xp_earned": 32.913000000000004,
+    "xp_earned": 29.81249999999999,
     "dominant_language": "Python",
     "issues_closed": 1,
     "issue_close_ratio": 0.2,
     "issue_score": 1.06,
-    "can_prestige": false,
-    "prestige_missing": [
-      "Need Level 10"
-    ]
+    "can_prestige": true,
+    "prestige_missing": []
   },
-  "last_update": "2026-12-12T21:52:53.164739+00:00"
+  "last_update": "2026-12-13T21:09:46.849139+00:00"
 }
