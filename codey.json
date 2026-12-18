@@ -1,12 +1,12 @@
 {
-  "health": 28.015666666666675,
-  "hunger": 84.04700000000003,
+  "health": 23.02900000000001,
+  "hunger": 69.08700000000003,
   "happiness": 0.0,
   "energy": 0,
   "level": 10,
-  "streak": 18,
-  "total_commits": 1002,
-  "mood": "exhausted",
+  "streak": 19,
+  "total_commits": 1004,
+  "mood": "struggling",
   "rpg_stats": {},
   "achievements": [
     "🧙‍♂️ Elder Council",
@@ -17,15 +17,6 @@
     "🐛 Bug Slayer"
   ],
   "history": [
-    {
-      "timestamp": "2026-11-16T15:22:33.074494+00:00",
-      "daily_commits": 0,
-      "daily_prs": 0,
-      "health": 33.333333333333336,
-      "mood": "exhausted",
-      "streak": 10,
-      "tier": "elder"
-    },
     {
       "timestamp": "2026-11-17T15:46:18.959653+00:00",
       "daily_commits": 10,
@@ -286,31 +277,38 @@
       "mood": "struggling",
       "streak": 17,
       "tier": "elder"
+    },
+    {
+      "timestamp": "2026-12-18T12:20:16.375378+00:00",
+      "daily_commits": 2,
+      "daily_prs": 0,
+      "health": 28.015666666666675,
+      "mood": "exhausted",
+      "streak": 18,
+      "tier": "elder"
     }
   ],
   "brutal_stats": {
     "tier": "elder",
-    "github_years": 10.789869952087612,
+    "github_years": 10.792607802874743,
     "social_score": 1.25,
     "social_penalties": [],
     "social_bonuses": [
       "quality_curator"
     ],
-    "avg_repo_quality": 0.851968503937009,
+    "avg_repo_quality": 0.8628318584070807,
     "commit_quality_score": 1.0,
     "commit_quality_penalties": [],
-    "commit_quality_bonuses": [
-      "clean_history"
-    ],
+    "commit_quality_bonuses": [],
     "multipliers": {
       "xp": 0.25,
       "decay": 0.8,
       "requirements": 4.0
     },
-    "total_stars": 680,
-    "self_starred_count": 148,
+    "total_stars": 675,
+    "self_starred_count": 131,
     "language_diversity_penalty": 1.0,
-    "xp_earned": 60.480000000000004,
+    "xp_earned": 10.080000000000002,
     "dominant_language": "Python",
     "issues_closed": 2,
     "issue_close_ratio": 0.4,
@@ -318,5 +316,5 @@
     "can_prestige": true,
     "prestige_missing": []
   },
-  "last_update": "2026-12-17T12:42:50.620679+00:00"
+  "last_update": "2026-12-18T12:20:16.375378+00:00"
 }
