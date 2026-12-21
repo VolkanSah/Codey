@@ -1,10 +1,10 @@
 {
-  "health": 19.208166666666674,
-  "hunger": 35.124500000000026,
+  "health": 19.97483333333334,
+  "hunger": 17.424500000000027,
   "happiness": 0.0,
-  "energy": 22.5,
+  "energy": 42.5,
   "level": 10,
-  "streak": 19,
+  "streak": 18,
   "total_commits": 1005,
   "mood": "struggling",
   "rpg_stats": {},
@@ -17,15 +17,6 @@
     "🐛 Bug Slayer"
   ],
   "history": [
-    {
-      "timestamp": "2026-11-19T15:31:21.554860+00:00",
-      "daily_commits": 9,
-      "daily_prs": 0,
-      "health": 21.674999999999997,
-      "mood": "struggling",
-      "streak": 11,
-      "tier": "elder"
-    },
     {
       "timestamp": "2026-11-20T15:10:13.698688+00:00",
       "daily_commits": 21,
@@ -286,11 +277,20 @@
       "mood": "struggling",
       "streak": 18,
       "tier": "elder"
+    },
+    {
+      "timestamp": "2026-12-21T14:44:14.058125+00:00",
+      "daily_commits": 0,
+      "daily_prs": 0,
+      "health": 19.208166666666674,
+      "mood": "struggling",
+      "streak": 19,
+      "tier": "elder"
     }
   ],
   "brutal_stats": {
     "tier": "elder",
-    "github_years": 10.798083504449007,
+    "github_years": 10.80082135523614,
     "social_score": 1.25,
     "social_penalties": [],
     "social_bonuses": [
@@ -308,7 +308,7 @@
     "total_stars": 675,
     "self_starred_count": 131,
     "language_diversity_penalty": 1.0,
-    "xp_earned": 7.475,
+    "xp_earned": 4.6,
     "dominant_language": "Python",
     "issues_closed": 2,
     "issue_close_ratio": 0.5,
@@ -316,5 +316,5 @@
     "can_prestige": true,
     "prestige_missing": []
   },
-  "last_update": "2026-12-20T11:52:13.749738+00:00"
+  "last_update": "2026-12-21T14:44:14.058125+00:00"
 }
