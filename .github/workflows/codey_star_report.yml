@@ -1,13 +1,3 @@
-# =============================================================================
-# WORKFLOW: Codey Star Report - [Codey Star Report]
-# PART OF:  Codey - No Mercy EDITION
-# =============================================================================
-# Role:        Automated Audit & Compliance (ESOL v1.1)
-# Copyright:   (c) 2026 VolkanSah
-# License:     Apache 2.0 + ESOL v1.1 (https://github.com/VolkanSah/ESOL)
-# Enforcement: Jurisdiction Berlin, Germany (StGB & DSGVO)
-# =============================================================================
-
 # Define the name for this specific reporting workflow
 name: Codey Star Report
 
@@ -17,10 +7,11 @@ on:
   workflow_dispatch:
   # Automated schedule using Cron syntax
   schedule:
-    - cron: '0 6 1  * *'   # Runs on the 1st of every month at 06:00 UTC
-    - cron: '0 6 15 * *'   # Runs on the 15th of every month at 06:00 UTC
+    - cron: '0 6 1 * *'   # Runs on the 1st of every month at 06:00 UTC
+    - cron: '0 6 15 * *'  # Runs on the 15th of every month at 06:00 UTC
 
-# Permissions: Needed to commit the generated report and history back to the repo
+# Permissions: Needed to commit the generated report and history back to the repo.
+# This steuert den automatischen GITHUB_TOKEN des Runners (nicht dein PAT).
 permissions:
   contents: write
 
@@ -31,10 +22,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Step 1: Clone the repository onto the runner
+      # WICHTIG: Hier KEIN `token:` angeben!
+      # Ohne eigenes Token nutzt checkout automatisch den GITHUB_TOKEN
+      # (inkl. "contents: write" von oben) - und genau der wird fuer `git push` benutzt.
+      # Dein frueheres GIT_TOKEN-PAT hatte offenbar kein Schreibrecht mehr -> 403 beim Push.
       - uses: actions/checkout@v4
         with:
-          # Use a custom token for authentication to avoid rate limits
-          token: ${{ secrets.GIT_TOKEN }}
+          persist-credentials: true
 
       # Step 2: Set up the Python environment
       - uses: actions/setup-python@v5
@@ -50,8 +44,14 @@ jobs:
       # Step 4: Execute the core logic script
       - name: Run Codey Star Report
         env:
-          # Map secrets to environment variables for the Python script
-          GIT_TOKEN:         ${{ secrets.GIT_TOKEN }}
+          # Pass secrets and variables as environment variables to Python.
+          # Beide Token-Namen werden immer gesetzt, je nachdem was vorhanden ist:
+          #   1. secrets.GIT_TOKEN (dein PAT), falls als Secret hinterlegt
+          #   2. sonst der automatische Runner-Token (github.token, = GITHUB_TOKEN)
+          # Leeres/nicht vorhandenes Secret ist "falsy" -> der Fallback greift.
+          # So kann dein Script GIT_TOKEN oder GITHUB_TOKEN lesen, egal welches da ist.
+          GITHUB_TOKEN: ${{ secrets.GIT_TOKEN || github.token }}
+          GIT_TOKEN: ${{ secrets.GIT_TOKEN || github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: python .codey/scripts/codey_star_report.py
 
@@ -61,12 +61,13 @@ jobs:
           # Configure the local Git identity for this job
           git config user.name  "Codey Bot"
           git config user.email "codey@bot"
-          
+
           # Stage the Markdown report and the append-only JSONL history file
           git add CODEY_STAR_REPORT.md .codey/stats_history.jsonl
-          
+
           # Only commit if there are actual differences; [skip ci] prevents re-triggering workflows
           git diff --staged --quiet || git commit -m "⭐ : codey star report generated [skip ci]"
-          
+
           # Push the changes back to the repository
+          # (Credentials kommen vom GITHUB_TOKEN aus Step 1)
           git push
