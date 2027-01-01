@@ -1,4 +1,4 @@
-# The Codey Gazette — 2026-11-01
+# The Codey Gazette — 2027-01-01
 
 ![]( https://github.com/VolkanSah.png?size=80)
 
@@ -6,20 +6,20 @@
 
 ---
 
-## BREAKING: 686 real stars (+8 since yesterday)
+## BREAKING: 674 real stars (-12 since yesterday)
 
 > GitHub/Shields inflates your count with self-stars and fork stars.
-> Their number: **899** — the inflation: **213**. You're welcome.
+> Their number: **832** — the inflation: **158**. You're welcome.
 
 ---
 
 | | Count |
 |---|---|
-| Real stars (earned) | **686** |
-| Self-stars removed | 176 |
-| Fork stars removed | 37 |
-| GitHub / Shields shows | 899 |
-| Inflation | 213 |
+| Real stars (earned) | **674** |
+| Self-stars removed | 132 |
+| Fork stars removed | 26 |
+| GitHub / Shields shows | 832 |
+| Inflation | 158 |
 
 ---
 
@@ -28,13 +28,13 @@
 
 | | Active | Archived | Total |
 |---|---|---|---|
-| Own Repos | 128 | 6 | 134 |
-| Own Stars | 593 | 93 | **686** |
-| Forks | 127 | 0 | 127 |
-| Fork Stars _(not counted)_ | 37 | 0 | 37 |
+| Own Repos | 90 | 23 | 113 |
+| Own Stars | 484 | 190 | **674** |
+| Forks | 104 | 0 | 104 |
+| Fork Stars _(not counted)_ | 26 | 0 | 26 |
 
-- Fork Ratio: 0.99 — clean
-- Repos with 0 stars: 31
+- Fork Ratio: 1.16 — clean
+- Repos with 0 stars: 24
 
 </details>
 
@@ -43,16 +43,16 @@
 
 | Repository | Stars |
 |---|---|
-| GPT-API-Integration-in-HTML-CSS-with-JS-PHP | 84 |
-| Exploring-the-Code-Interpreter-in-OpenAI-GPT | 43 |
+| How-to-OpenAI-compatible-API | 86 |
 | optimize-MySQL-MariaDB | 40 |
 | AI-API-Security-Best-Practices | 32 |
-| WordPress-Security-Scanner-advanced-use | 23 |
-| ModSecurity-Webserver-Protection-Guide | 23 |
+| WordPress-Security-Scanner-advanced-use | 24 |
+| ModSecurity-Webserver-Protection-Guide | 24 |
 | Auto-Proxy-Fetcher | 22 |
 | Bitcoin-Lottery-Miner | 19 |
-| Detection-Labs-for-Palantir-Style-Activity | 18 |
+| Detection-Labs-for-Palantir-Style-Activity | 19 |
 | PoisonIvory | 17 |
+| Multiple-Isolated-Tor-Instances-for-Hidden-Services | 14 |
 
 </details>
 
@@ -61,103 +61,72 @@
 
 | Repository | Stars |
 |---|---|
-| GPT-API-Integration-in-HTML-CSS-with-JS-PHP | 84 |
-| Exploring-the-Code-Interpreter-in-OpenAI-GPT | 43 |
+| How-to-OpenAI-compatible-API | 86 |
 | optimize-MySQL-MariaDB | 40 |
 | AI-API-Security-Best-Practices | 32 |
-| WordPress-Security-Scanner-advanced-use | 23 |
-| ModSecurity-Webserver-Protection-Guide | 23 |
+| WordPress-Security-Scanner-advanced-use | 24 |
+| ModSecurity-Webserver-Protection-Guide | 24 |
 | Auto-Proxy-Fetcher | 22 |
 | Bitcoin-Lottery-Miner | 19 |
-| Detection-Labs-for-Palantir-Style-Activity | 18 |
+| Detection-Labs-for-Palantir-Style-Activity | 19 |
 | PoisonIvory | 17 |
-| Multiple-Isolated-Tor-Instances-for-Hidden-Services | 13 |
+| Multiple-Isolated-Tor-Instances-for-Hidden-Services | 14 |
 | Windows-Cleaner | 10 |
 | NMAP-Black-Python | 9 |
 | Implementing-AI-Systems-Whitepaper | 9 |
+| Awesome-Audio-Visualizer | 9 |
 | VolkanSah | 8 |
-| SherlocksHome | 8 |
-| XSSPY-NCF | 8 |
+| Securing-FastAPI-Applications | 8 |
 | Python-Modules-Overview | 7 |
-| OpenAI-Cost-Calculator | 7 |
-| Securing-FastAPI-Applications | 7 |
 | STEP-Viewer-Pro | 7 |
 | The_Extractor.py | 6 |
-| OpenAI-Text-to-Speech-Interface | 6 |
 | InteliLink | 6 |
-| Awesome-Audio-Visualizer | 6 |
 | ModSecurity-rule-to-block-SQL-injection-attacks-in-PHP | 5 |
 | Human-like-Instagram-Unfollower | 5 |
 | Simple-Keyword-Rank-Scrapper | 5 |
-| SQLp-EDU | 5 |
-| Ransy-EDU | 5 |
 | Monitoring-outgoing-connections | 5 |
 | Custom-Fields-Eraser | 5 |
 | TNT | 5 |
 | Python-XPath-Tutorial | 4 |
-| GPT-over-CLI | 4 |
 | Tor-Network-Application-with-Stem-and-Scapy | 4 |
 | intelligent-Proxy-Management-System | 4 |
 | Debug-Logger-Pro | 4 |
 | writethrough-caching | 3 |
 | Instagram-Suspicious-Followers-Detection | 3 |
 | WP-Facebook-Engagement-Metrics | 3 |
-| The_Collector | 3 |
 | Implementierung-von-KI-Systemen-Whitepaper | 3 |
-| Debian-Based-AI-Developer-Server | 3 |
-| Stem-Local-Stream-Logger | 3 |
 | Twitter-X-AINewsBot | 3 |
-| OpenAi-GPT-GUI | 3 |
 | Security-Headers-Guide | 3 |
+| CryptoScanner | 3 |
 | Website-Backup-with-Wget | 2 |
 | encode-and-decode-php8 | 2 |
 | advanced-RAM-use-on-Bash-installed-systems | 2 |
-| Apache2-with-Nginx-Reverse-Proxy-and-Let-s-Encrypt-SSL-on-Debian-Ubuntu | 2 |
 | PHP-Libraries-Overview | 2 |
-| Web-Interface-for-Running-Python-Scripts | 2 |
 | Python-Script-Runner-Debugger | 2 |
 | Python-Command-Overview-for-handling-files | 2 |
-| Web-Business-Card | 2 |
+| Dev-Server-Toolbox | 2 |
 | How-to-use-fcrackzip | 2 |
-| Text-to-Speech-PyGUI-for-Whisper | 2 |
-| x201-BatConsole | 2 |
-| CryptoScanner | 2 |
-| Android-GOD-Mode | 2 |
-| CMIFC | 2 |
+| BatConsole | 2 |
+| Codey | 2 |
 | Safe-Honeypot | 2 |
-| Bash-script-for-monitoring-and-restarting-services | 1 |
-| creatig-Joomla-plugin-like-for-breadcrumbs | 1 |
-| how-to-Magento-2-plugin | 1 |
+| How-to-Secure-Your-Git-Ass | 2 |
 | check-keywordrank-in-Google-search-with-js | 1 |
-| how-to-booking.com-api | 1 |
 | get-top-twitter-Hashtags | 1 |
-| Twitter-Auto-Responder | 1 |
-| JavaScript-XPath-Tutorial | 1 |
 | playing-with-scapy-and-stem | 1 |
 | Media-Upload-only-for-Admins-in-WordPress | 1 |
-| simple-lazyload-function | 1 |
 | Warning-function-for-WordPress | 1 |
 | WIN_lookup_adminShares | 1 |
-| Family-Legal-Support-System | 1 |
-| WP-Admin-Post-View-All | 1 |
-| BrowserGamesSpy | 1 |
 | JavaScript-DOM-Control-and-Event-Listeners | 1 |
 | work-with-Hydra | 1 |
-| John-the-Ripper-meets-Hydra | 1 |
 | Debian-System-Backup-and-Restore-Script | 1 |
-| Dev-Server-Toolbox | 1 |
 | How-to-Kill-Crypto-Money | 1 |
 | CSS-Cleaner | 1 |
 | Super-Sexy-Custom-Buttons | 1 |
 | TSO-Swift-Simulator-fork | 1 |
-| CryptGuardian | 1 |
 | External-DB-Dummy-Plugin-for-WordPress | 1 |
-| Codey | 1 |
 | CLI-Baseline | 1 |
 | ig2-terrain-generator | 1 |
-| Check-Git-ML-Repo-Analyzer | 1 |
-| ai-hub | 1 |
-| How-to-Secure-Your-Git-Ass | 1 |
+| safety-Pornmaker | 1 |
 
 </details>
 
@@ -167,11 +136,28 @@
 | Repository | Stars |
 |---|---|
 | ChatGPT-ShellMaster | 59 |
+| Exploring-the-Code-Interpreter-in-OpenAI-GPT | 43 |
 | aicc-comments-reply | 21 |
+| SherlocksHome | 8 |
+| XSSPY-NCF | 8 |
 | WP-Claude-Interface | 8 |
+| OpenAI-Cost-Calculator | 7 |
+| OpenAI-Text-to-Speech-Interface | 6 |
+| GPT-over-CLI | 4 |
 | Social-Media-Poster-GUI | 4 |
+| The_Collector | 3 |
+| Debian-Based-AI-Developer-Server | 3 |
+| Stem-Local-Stream-Logger | 3 |
+| OpenAi-GPT-GUI | 3 |
+| Apache2-with-Nginx-Reverse-Proxy-and-Let-s-Encrypt-SSL-on-Debian-Ubuntu | 2 |
+| Text-to-Speech-PyGUI-for-Whisper | 2 |
+| Android-GOD-Mode | 2 |
+| CMIYC | 2 |
 | Obsidian-Nightfall | 1 |
+| ai-hub | 1 |
 | The-Guild-2-Gun-Factory | 0 |
+| WP-AI-HUB | 0 |
+| gradio_app_boilerplate | 0 |
 
 </details>
 
@@ -192,28 +178,17 @@
 | scapy-fork | 1 |
 | transcriber_app-fork | 1 |
 | openapi-generator-fork | 1 |
-| OpenAI-GPT-Code-Automation-fork | 1 |
 | alpaca-lora-fork | 1 |
-| awesome-prompts-fork | 1 |
-| Open-Sora-Plan-fork | 1 |
 | public-apis-fork | 1 |
-| plandex-fork | 1 |
-| LocalAI-fork | 1 |
 | AIOS-fork | 1 |
-| awesome-gpts-fork | 1 |
-| wails-fork | 1 |
 | deepdarkCTI-fork | 1 |
-| bitcoindigger-fork | 1 |
 | awesome-annual-security-reports-fork | 1 |
 | Wan2.1-fork | 1 |
 | Gemini-AI-Chat-Interface-fork | 1 |
 | cookbook-fork | 1 |
 | awesome-llm-apps-fork | 1 |
-| Bluetooth-Attacks-CVE-20-fork25-27840 | 1 |
 | air-light-fork | 1 |
-| btc-hack-fork | 1 |
 | wp-autoplugin-fork | 1 |
-| Ripple-Lead-Finder-fork | 1 |
 
 </details>
 
