@@ -1,10 +1,10 @@
 {
-  "health": 15.033333333333333,
+  "health": 21.7,
   "hunger": 2.6,
   "happiness": 0.0,
-  "energy": 42.5,
+  "energy": 62.5,
   "level": 10,
-  "streak": 17,
+  "streak": 16,
   "total_commits": 1058,
   "mood": "struggling",
   "rpg_stats": {},
@@ -17,15 +17,6 @@
     "🐛 Bug Slayer"
   ],
   "history": [
-    {
-      "timestamp": "2026-11-30T18:50:48.890422+00:00",
-      "daily_commits": 0,
-      "daily_prs": 0,
-      "health": 16.708333333333332,
-      "mood": "struggling",
-      "streak": 16,
-      "tier": "elder"
-    },
     {
       "timestamp": "2026-12-02T01:49:26.892270+00:00",
       "daily_commits": 0,
@@ -286,11 +277,20 @@
       "mood": "struggling",
       "streak": 18,
       "tier": "elder"
+    },
+    {
+      "timestamp": "2027-01-01T14:45:40.615723+00:00",
+      "daily_commits": 0,
+      "daily_prs": 0,
+      "health": 15.033333333333333,
+      "mood": "struggling",
+      "streak": 17,
+      "tier": "elder"
     }
   ],
   "brutal_stats": {
     "tier": "elder",
-    "github_years": 10.82819986310746,
+    "github_years": 10.830937713894592,
     "social_score": 1.25,
     "social_penalties": [],
     "social_bonuses": [
@@ -316,5 +316,5 @@
     "can_prestige": true,
     "prestige_missing": []
   },
-  "last_update": "2026-12-31T14:10:06.232162+00:00"
+  "last_update": "2027-01-01T14:45:40.615723+00:00"
 }
